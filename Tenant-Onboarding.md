@@ -8,4 +8,4 @@ All the customer's resources are located within the customer's tenant and theref
 
 ## Authentification flow
 
-![](https://www.lucidchart.com/publicSegments/view/95f5932f-7e78-4412-9d16-25ebc3b992a1/image.pdf)
+![](https://www.lucidchart.com/publicSegments/view/b8b142f6-eb64-4782-8fb4-feeb94d93be4/image.png)
