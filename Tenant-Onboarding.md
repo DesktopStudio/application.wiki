@@ -27,4 +27,10 @@ desktop.studio needs **Contributor Rights** on the Azure subscribtion containing
 ![](https://www.lucidchart.com/publicSegments/view/3e27811b-6c97-4f51-bb11-3ac6848c3ce9/image.png)
 [Klick here for more info.](https://docs.microsoft.com/en-us/azure/role-based-access-control/overview)
 
-## Tenant configuration
+## Tenant onboarding
+Application Registration
+Details for desktop.studio
+- Admin RG
+- virtual Network
+- AADS (if applicable)
+
