@@ -1,6 +1,6 @@
 desktop.studio can be run in multiple different configruation regarding Active Directory:
 ## Azure Active Directory Domain Services
-With the exception of Windows 10 and Windows Server 2019, all Operating Systems require Kerberos to join an Active Directory Domain. As Azure Active Directory does not provide Kerberos, an additional Azure PaaS Service is needed. This so called Active Directory Domain Services (ADDS) offers Kerberos. In this mode, all Machines are automatically AD joined.
+With the exception of Windows 10 and Windows Server 2019, all Operating Systems require Kerberos to join an Active Directory Domain. As Azure Active Directory does not provide Kerberos, an additional Azure PaaS Service is needed. This so called Active Directory Domain Services (ADDS) offers Kerberos. **In this mode, all Machines are automatically AD joined.**
 ### Pro
 All Machines can be active directory joined.
 ### Contra
