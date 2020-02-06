@@ -53,7 +53,30 @@ The permissions overview has to look like this, once you are finished:
 **Step 2:** Click on "Access control", press "Add" under "Add role assingment". Then write "Contributor" under "Role", "desktop.studio" under "Select" and then select the desktop.studio application which you just created before under "Application Registration". Now press "Save".
 ![](https://www.lucidchart.com/publicSegments/view/834e8183-0b25-4e69-821f-80d722e8abb4/image.png)
 
-Details for desktop.studio
+### Details needed by desktop.studio
+
+Please send the following information to onboarding@desktop.studio:
+
+**1. Company Name**
+Your company name, as registered for your Azure account.
+
+**2. Prefix**
+Your azure tenant prefix, which you chose for all your resources.
+
+**3. Tenant ID**
+The ID of your Azure tenant. This can be found for example under "App registration" --> "desktop.studio":
+8
+
+**4. Application ID**
+The ID of the desktop.studio app in your tenant. This can also be found for example under "App registration" --> "desktop.studio":
+9
+
+**5. Application secret**
+The application secret, which you saved before under "Application Registration" in step 4.
+
+**6. Subscription ID**
+
+
 - Admin RG
 - virtual Network
 - AADS (if applicable)
