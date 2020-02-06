@@ -29,20 +29,23 @@ desktop.studio needs **Contributor Rights** on the Azure subscribtion containing
 
 ## Tenant onboarding
 ### Application Registration
-Go to "App registartion" in your Azure portal and klick on "New registration".
+**Step 1:** Go to "App registartion" in your Azure portal and klick on "New registration".
 ![](https://www.lucidchart.com/publicSegments/view/e8eaea43-b5cf-4543-8216-c76610cdd17b/image.png)
 
-Enter "desktop.studio" as user-facing display name, select the Single Tenant option under Account type and enter "https://app.desktop.studio" as the Redirect URI.
+**Step 2:** Enter "desktop.studio" as user-facing display name, select the Single Tenant option under Account type and enter "https://app.desktop.studio" as the Redirect URI.
 ![](https://www.lucidchart.com/publicSegments/view/10c771ff-b932-459d-b68c-f08c2e45e040/image.png)
 
-Next click on "Certificates & secrets", press "New client secret", enter "desktop.studio" as description and select that the secret should never expire. Then click "Add".
+**Step 3:** Click on "Certificates & secrets", press "New client secret", enter "desktop.studio" as description and select that the secret should never expire. Then click "Add".
 ![](https://www.lucidchart.com/publicSegments/view/56ff4a35-f1b4-4a72-aa72-663d2c2040e5/image.png)
 
-Make sure to save the secrets value somewhere else. This needs to be forwarded to desktop.studio. The value can only be accessed druing the registration processes!
+**Step 4:** Make sure to save the secrets value somewhere else. This needs to be forwarded to desktop.studio. The value can only be accessed druing the registration processes!
 ![](https://www.lucidchart.com/publicSegments/view/6e8903cf-7bd0-4677-85a5-652584ed583b/image.png)
 
-Now click on "API permissions" and select "Add a permission". All required Permissions can be found in the "Microsoft Graph". Add all permissions required under "Azure Active Directory Rights Needed" as mentioned earlier on this page. Make sure to chose correctly between "Delegated permissions" and "Application permissions" exactly as stated under "Azure Active Directory Rights Needed".
+**Step 5:** Click on "API permissions" and select "Add a permission". All required Permissions can be found in the "Microsoft Graph". Add all permissions required under "Azure Active Directory Rights Needed" as mentioned earlier on this page. Make sure to chose correctly between "Delegated permissions" and "Application permissions" exactly as stated under "Azure Active Directory Rights Needed".
 ![](https://www.lucidchart.com/publicSegments/view/b9f33afe-7ff5-49f3-9636-a1f9d5860dcd/image.png)
+The permissions overview has to look like this, once you are finished:
+![](https://www.lucidchart.com/publicSegments/view/158e347f-e81e-4073-955e-407f292c2416/image.png)
+
 
 Details for desktop.studio
 - Admin RG
