@@ -30,7 +30,12 @@ If present, a local AD may be used.
 All Machines can be AD joined without the need of any additional services.
 ### Contra
 * Additional configruation is needed.
-* Cloud and on premise resources are not completly separated anymore
+* Cloud and on premise resources are not completly separated anymore.
+### Requirements
+* The virtual Network provided to desktop.studio needs be able to reach the Domain Controllers (Site to Site VPN).
+* desktop.studio needs the credentials of an Account which has the permission to join Machines to AD.
+### Effects
+All Machines are automatically AD joined.
 
 
 ## No Domain
