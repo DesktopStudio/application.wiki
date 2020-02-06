@@ -4,7 +4,7 @@ It is recommended to use at least a 23 bit virtual network and to reserve some s
 
 ## Security
 In order to limit the access to the virtual Machines running on Azure, they are protected by VM based Network Security Groups. For every connect request received through desktop.studio, a temporary exception is created based on the clients public IP address. There is the possibility to make permantent exceptions for the public IP addresses of the local Offices.
-
+![](https://www.lucidchart.com/publicSegments/view/d4e731c1-95aa-41c1-bb9b-cb6e11c34691/image.png)
 
 ## Proxy
 Remote Desktop connections to the virtual machines running on Azure should be excluded from any proxy. As described under Security, for every connection request through desktop.studio, a network security rule is created based on the clients public IP. This public IP Address is determined by the backend through the request it receives from the frontend running on the users Machine. Therefore the desktop.studio Backend IP Addresses need to be excluded from the proxy as well.
