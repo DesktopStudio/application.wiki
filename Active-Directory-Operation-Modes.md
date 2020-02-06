@@ -1,3 +1,6 @@
+# Overview
+
+# Active Directory Operation Modes
 desktop.studio can be run in multiple different configruation regarding Active Directory. If the users are located in a local Active Directory, a AD Connect Service is required.
 The following Modes are available:
 * Azure Active Directory Domain Services
