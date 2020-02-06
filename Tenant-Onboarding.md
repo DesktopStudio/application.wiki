@@ -23,7 +23,7 @@ All the customer's resources are located within the customer's tenant and theref
 For a more details on these rights visit [Azure permission reference](https://docs.microsoft.com/en-us/graph/permissions-reference).
 
 ## Subscribtion Rights Needed
-desktop.studio needs **Contributor Rights** on the Azure subscribtion which administrates the desktop.studio resources. It is recommende to create a new subscrition for desktop.studio, which makes it possible to keep already existing subscribtions, which desktop.studio does not need to access, separte. Alternatively it is possible to give desktop.studio the rights to an already existing subscribtion to create the the necessary resources there. 
+desktop.studio needs **Contributor Rights** on the Azure subscribtion which administrates the desktop.studio resources. It is recommende to create a new subscrition for desktop.studio, which makes it possible to keep already existing subscribtions, which desktop.studio does not need to access to, separte. Alternatively it is possible to give desktop.studio the rights to an already existing subscribtion to create the the necessary resources there. 
 ![](https://www.lucidchart.com/publicSegments/view/12d84aad-c1e2-4c2b-836f-56467b9f3ec0/image.png)
 [Klick here for more info.](https://docs.microsoft.com/en-us/azure/role-based-access-control/overview)
 
