@@ -28,7 +28,7 @@ desktop.studio needs **Contributor Rights** on the Azure subscribtion containing
 [Klick here for more info.](https://docs.microsoft.com/en-us/azure/role-based-access-control/overview)
 
 ## Tenant onboarding
-###Application Registration
+### Application Registration
 Go to "App registartion" in your Azure portal and klick on "New registration".
 ![](https://www.lucidchart.com/publicSegments/view/e8eaea43-b5cf-4543-8216-c76610cdd17b/image.png)
 
