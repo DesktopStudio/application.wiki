@@ -24,8 +24,6 @@ The permissions overview has to look like this, once you are finished:
 ![](https://www.lucidchart.com/publicSegments/view/834e8183-0b25-4e69-821f-80d722e8abb4/image.png)
 
 ## Details needed by desktop.studio
-Please send the following information to onboarding@desktop.studio:
-
 **1. Company Name:** The company name, as registered for your Azure account.
 
 **2. Prefix (optional):** Chose a custom prefix which is used for all desktop.studio resources in Azure. This helps to easily identify these resources. The standard prefix used is "ds_".
