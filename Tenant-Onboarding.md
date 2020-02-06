@@ -28,7 +28,7 @@ The permissions overview has to look like this, once you are finished:
 
 **2. Prefix (optional):** Chose a custom prefix which is used for all desktop.studio resources in Azure. This helps to easily identify these resources. The standard prefix used is "ds_".
 
-**3. Tenant ID:** The ID of your Azure tenant. This can be found under "App registration" -> "desktop.studio".
+**3. Tenant ID:** The ID of the Azure tenant. This can be found under "App registration" -> "desktop.studio".
 ![](https://www.lucidchart.com/publicSegments/view/5d4a3776-3078-4a70-b362-2b4ee81560ce/image.png)
 
 **4. Application ID:** The ID of the desktop.studio app in your tenant. This can be found under "App registration" -> "desktop.studio".
