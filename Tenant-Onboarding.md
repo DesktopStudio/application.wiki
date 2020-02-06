@@ -28,36 +28,34 @@ The permissions overview has to look like this, once you are finished:
 
 Please send the following information to onboarding@desktop.studio:
 
-**1. Company Name:** Your company name, as registered for your Azure account.
+**1. Company Name:** The company name, as registered for your Azure account.
 
-**2. Prefix:** Your azure tenant prefix, which you chose for all your resources.
+**2. Prefix (optional):** Chose a custom prefix which is used for all desktop.studio resources in Azure. This helps to easily identify these resources. The standard prefix used is "ds_".
 
-**3. Tenant ID:** The ID of your Azure tenant. This can be found for example under "App registration" --> "desktop.studio".
+**3. Tenant ID:** The ID of your Azure tenant. This can be found under "App registration" -> "desktop.studio".
 ![](https://www.lucidchart.com/publicSegments/view/5d4a3776-3078-4a70-b362-2b4ee81560ce/image.png)
 
-**4. Application ID:** The ID of the desktop.studio app in your tenant. This can also be found for example under "App registration" -> "desktop.studio".
+**4. Application ID:** The ID of the desktop.studio app in your tenant. This can be found under "App registration" -> "desktop.studio".
 ![](https://www.lucidchart.com/publicSegments/view/cd1e9f37-f859-4c91-8a80-97dce17c9d93/image.png)
 
-**5. Application Secret:** The application secret, which you saved before under "Application Registration" in step 4.
+**5. Application Secret:** The application secret, which was saved before under "Application Registration" in step 4.
+![](https://www.lucidchart.com/publicSegments/view/6e8903cf-7bd0-4677-85a5-652584ed583b/image.png)
 
-**6. Subscription ID:** The ID of the Azure subscribtion the desktop.studio resources will be allocated to. Can be found under "Subscriptions" in your Azure portal.
+**6. Subscription ID:** Provide the ID of the Azure subscribtion, which the desktop.studio resources will be allocated to. Can be found under "Subscriptions" in the Azure portal.
 ![](https://www.lucidchart.com/publicSegments/view/3e5a946b-2c80-45f1-bb62-ae60a77d47ff/image.png)
 
-**7. Main Domain:** Your main domain for your Azure tenant. (Usually the part after the "@" of your admin email address)
+**7. Allowed Domains:** List all domains, which should have access to desktop.studio services.
 
-**8. Allowed Domains (optional):** List all other domains, which should have access to desktop.studio services.
-
-**9. AADS Domain (optional):** This information is required, if you have Azure AD Domain Services active and the desktop.studio resources are joined to it (instead of directly to the AAD). Your "Azure AD Domain Services" can be found in your Azure portal.
+**8. AADS Domain (optional):** This information is required, if Azure AD Domain Services is active and the desktop.studio resources are joined to it (instead of directly to the AAD). "Azure AD Domain Services" can be found in the Azure portal.
 ![](https://www.lucidchart.com/publicSegments/view/b52d0fcf-f0e0-4e6f-b8f9-ada2f8e2c8e2/image.png)
 
-**10. Locations:** Chose all server locations, which you want to have available in desktop.studio. When creating a new farm in desktop.studio, you will have only those locations available to chose from. You can find a list of all possible Microsoft server locations [here](https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.documents.locationnames?view=azure-dotnet). Please note that desktop.studio requires the exact region namen listed under "Fields".
+**9. Locations:** List all data center locations, which should be available inside desktop.studio. When creating a new farm in desktop.studio, users will have only these locations available to chose from. A list of all possible Microsoft data center locations can be found [here](https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.documents.locationnames?view=azure-dotnet). Please note that desktop.studio requires the exact region namen listed under "Fields".
 
-**11. Virtual Network Resource Group:** The name of your Virtual Network Resource Group in Azure. Please note, that every Location chosen under point 10 needs a seperate Virtual Network Resource Group. Please note that this name is case sensitive (there is a clear difference between small and capital letters). This information can be found in your Azure portal under "Virtual networks".
+**10. Virtual Network Resource Group:** The name of the Virtual Network Resource Group in Azure used for desktop.studio. Every Location chosen under point 9 needs a seperate Virtual Network Resource Group. _Please note that this name is case sensitive (there is a clear difference between small and capital letters)!_ This information can be found in the Azure portal under "Virtual networks".
 ![](https://www.lucidchart.com/publicSegments/view/2aabcd30-2b39-4137-9b1a-e73929bc5039/image.png)
 
-**12. Virtual Network Name:** The name of your Virtual Network. Please note that this name is case sensitive (there is a clear difference between small and capital letters). This information can be found in your Azure portal under "Virtual networks".
+**11. Virtual Network Name:** The name of the Virtual Network within the Virtual Network Resource Group. _Please note that this name is case sensitive (there is a clear difference between small and capital letters)!_ This information can be found in your Azure portal under "Virtual networks".
 ![](https://www.lucidchart.com/publicSegments/view/dc3e7c60-1c4f-43a3-aa7b-83cb19476d53/image.png)
 
-**13. Subnet Name:** The name of the Subnet of your Virtual Network Resource Group in Azure. If you have more then one Virtual Network Resource Group you will have to send all Subnet names to desktop.studio. Please note that this name is case sensitive (there is a clear difference between small and capital letters). This information can be found when entering your Virtual Network Resource Group and clicking on "Subnets".
+**12. Subnet Name:** The name of the Subnet of the Virtual Network in Azure. If there are more then one Virtual Network  desktop.studio requires all Subnets used. _Please note that this name is case sensitive (there is a clear difference between small and capital letters)!_ This information can be found when entering the Virtual Network Resource Group and clicking on "Subnets".
 ![](https://www.lucidchart.com/publicSegments/view/63a065d7-897b-443e-aecc-7b53b2dfa812/image.png)
-
