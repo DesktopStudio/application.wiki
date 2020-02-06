@@ -1,4 +1,9 @@
 ## Security
+In order to limit the access to the virtual Machines running on Azure, they are protected by VM based Network Security Groups. For every connect request received through desktop.studio, a temporary exception is created based on the clients public IP address. There is the possibility to make permantent exceptions for the public IP addresses of the local Offices.
+
+
 ## Proxy
+Remote Desktop connections to the virtual machines running on Azure should be excluded from any proxy. As described under Security, for every connection request through desktop.studio, a network security rule is created based on the clients public IP. This public IP Address is determined by the backend through the request it receives from the frontend running on the users Machine. Therefore the desktop.studio Backend IP Addresses need to be excluded from the proxy as well.
+
 ## Site to Site VPN
 There are many Use Cases where the Machines running on Azure need to access local resources like license Servers or Storage Accounts. For these cases it makes sense to create a VPN tunnel between the local datacenter and the virtual Network on Azure.
