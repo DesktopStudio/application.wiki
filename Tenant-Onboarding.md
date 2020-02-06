@@ -2,7 +2,7 @@
 **Step 1:** Go to "App registartion" in your Azure portal and klick on "New registration".
 ![](https://www.lucidchart.com/publicSegments/view/e8eaea43-b5cf-4543-8216-c76610cdd17b/image.png)
 
-**Step 2:** Enter "desktop.studio" as user-facing display name, select the Single Tenant option under Account type and enter "https://app.desktop.studio" as the Redirect URI.
+**Step 2:** Enter "desktop.studio" as user-facing display name, select the Single Tenant option under Account type and enter "https://app.desktop.studio" as the Redirect URI. Click on "Register".
 ![](https://www.lucidchart.com/publicSegments/view/10c771ff-b932-459d-b68c-f08c2e45e040/image.png)
 
 **Step 3:** Click on "Certificates & secrets", press "New client secret", enter "desktop.studio" as description and select that the secret should never expire. Then click "Add".
