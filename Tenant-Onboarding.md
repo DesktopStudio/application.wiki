@@ -2,7 +2,7 @@
 As desktop.studio is administering and optimizing the resources within the customers own Microsoft tenant, it needs to have certain rights within the customers tenant. This document shall give an overview of the application's functionality and reasoning for why it needs which rights. 
 
 ## General Overview
-All the customer's resources are located within the customer's tenant and therefore under his full control. All rights are assinged on the resource level based on group memberships within the AAD (Azure Active Directory). Every Resource which is created by desktop.studio has the prefix "ds_". "Farms" within the desktop.studio app correspond to recource groups in Azure.
+All the customer's resources are located within the customer's tenant and therefore under his full control. All rights are assinged on the resource level based on group memberships within the AAD (Azure Active Directory). Every Resource created by desktop.studio has the prefix "ds_". "Farms" within the desktop.studio app correspond to recource groups in Azure.
 
 ![](https://www.lucidchart.com/publicSegments/view/d10818d0-7377-4e5a-96d6-da732b944938/image.png)
 
