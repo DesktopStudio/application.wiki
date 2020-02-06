@@ -8,7 +8,7 @@ All the customer's resources are located within the customer's tenant and theref
 
 ## Authentification flow
 
-![](https://www.lucidchart.com/publicSegments/view/b8b142f6-eb64-4782-8fb4-feeb94d93be4/image.png)
+![](https://www.lucidchart.com/publicSegments/view/e9e88568-f6a7-4197-9907-b0e3c91e295b/image.png)
 
 ## Rights needed
 |Name|Right type|Description|Why do we need it|
