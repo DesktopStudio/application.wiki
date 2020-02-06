@@ -46,6 +46,12 @@ desktop.studio needs **Contributor Rights** on the Azure subscribtion containing
 The permissions overview has to look like this, once you are finished:
 ![](https://www.lucidchart.com/publicSegments/view/158e347f-e81e-4073-955e-407f292c2416/image.png)
 
+### Subscription Rights
+**Step 1:** Go to "Subscrptions" in your Azure portal and click on the subscription you would like to have the desktop.studio resources allocated to. 
+![](https://www.lucidchart.com/publicSegments/view/1439814e-9dd7-4d6b-a4a2-d156350a89b4/image.png)
+
+**Step 2:** Click on "Access control", press "Add" under "Add role assingment". Then write "Contributor" under "Role", "desktop.studio" under "Select" and then select the desktop.studio application which you just created before under "Application Registration". Now press "Save".
+![](https://www.lucidchart.com/publicSegments/view/834e8183-0b25-4e69-821f-80d722e8abb4/image.png)
 
 Details for desktop.studio
 - Admin RG
