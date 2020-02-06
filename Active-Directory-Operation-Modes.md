@@ -37,5 +37,14 @@ All Machines can be AD joined without the need of any additional services.
 ### Effects
 All Machines are automatically AD joined.
 
-
 ## No Domain
+If the Machines are not Domain Joined, during the VM provisioning process, desktop.studio creates a local superuser. Any user who connects to the Machine is automatically logged in with the superuser account.
+### Pro
+No additional configuration needed.
+### Contra
+* Every user is logged in with the same account.
+* It is not possible to connect multiple users to the same VM at the same time.
+### Requirements
+None
+### Effects
+Any user who connects to the Machine is automatically logged in with the superuser account.
