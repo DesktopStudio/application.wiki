@@ -10,7 +10,7 @@ All the customer's resources are located within the customer's tenant and theref
 
 ![](https://www.lucidchart.com/publicSegments/view/e9e88568-f6a7-4197-9907-b0e3c91e295b/image.png)
 
-## Azure Active Directory Rights needed
+## Azure Active Directory Rights Needed
 |Name|Type|Description|Why do we need it|Required|
 |---|---|---|---|---|
 |Directory.Read.All|Application|Allows the app to read data in your organization's directory, such as users, groups and apps, without a signed-in user.|Needed to list all [group memberships](https://docs.microsoft.com/en-us/graph/api/group-list-transitivememberof?view=graph-rest-1.0&tabs=http) of a user.|Yes|
