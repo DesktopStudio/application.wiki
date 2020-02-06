@@ -22,4 +22,7 @@ All the customer's resources are located within the customer's tenant and theref
 
 For a more details on these rights visit [Azure permission reference](https://docs.microsoft.com/en-us/graph/permissions-reference).
 
+## Subscribtion Rights Needed
+desktop.studio needs **Contributor Rights** on the Azure subscribtion to be able to be able to access the AAD and make the necessary changes. [Klick here for more info.](https://docs.microsoft.com/en-us/azure/role-based-access-control/overview)
+
 ## Tenant configuration
