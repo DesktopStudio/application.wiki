@@ -19,6 +19,7 @@ All the customer's resources are located within the customer's tenant and theref
 |User.Read.All|Azure Active Directory|Delegated|Allows the app to read the full set of profile properties, reports, and managers of other users in your organization, on behalf of the signed-in user.|Needed so desktop.studio can list all users and asign permissions. This also allows us to get the user details during login.|Yes|
 |User.ReadWrite.All|Azure Active Directory|Application|Allows the app to create and delete users as well as reset user passwords on behalf of the signed-in user.|This is only needed if you want to be able to create/change/delete users via the desktop.studio app.|No|
 |AppRoleAssignment.ReadWrite.All|Azure Active Directory|Application|Allows the app to assign a user or a group to an application. Role assingments may be created, read, updated, and deleted.|Needed if a virtual machine is joined directly to AAD instead of Azure AD Domain Service. Also we need this to assign specific roles to users or groups. [Klick here for more info.](https://docs.microsoft.com/en-us/graph/api/resources/approleassignment?view=graph-rest-beta)|Yes|
+
 For a more details on these rights visit [Azure permission reference](https://docs.microsoft.com/en-us/graph/permissions-reference).
 
 ## Tenant configuration
