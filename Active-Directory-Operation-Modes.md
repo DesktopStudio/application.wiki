@@ -1,4 +1,4 @@
-desktop.studio can be run in multiple different configruation regarding Active Directory:
+desktop.studio can be run in multiple different configruation regarding Active Directory. If the users are located in a local Active Directory, a AD Connect Service is required.
 ## Azure Active Directory Domain Services
 With the exception of Windows 10 and Windows Server 2019, all Operating Systems require Kerberos to join an Active Directory Domain. As Azure Active Directory does not provide Kerberos, an additional Azure PaaS Service is needed. This so called Active Directory Domain Services (ADDS) offers Kerberos. 
 ### Pro
@@ -8,6 +8,7 @@ The AADS Service causes additional costs.
 ### Requirements
 * The virtual Network provided to desktop.studio needs be able to reach the Domain Controllers
 * desktop.studio needs the credentials of an Account which has the permission to join Machines to ADDS.
+* If there is an AD Connect, Password Hash Synchronization needs to be enabled.
 ### Effects
 All Machines are automatically AD joined.
 
@@ -21,9 +22,15 @@ No additional configuration needed.
 ###  Requirements
 none
 ### Effects
-Windows 10 and Windows 2019 Operating Systems are AAD joined. All others are not Domain Joined
+Windows 10 and Windows 2019 Operating Systems are AAD joined.
 
 ## Local Domain
+If present, a local AD may be used.
+### Pro
+All Machines can be AD joined without the need of any additional services.
+### Contra
+* Additional configruation is needed.
+* Cloud and on premise resources are not completly separated anymore
 
 
 ## No Domain
