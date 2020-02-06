@@ -10,15 +10,15 @@ All the customer's resources are located within the customer's tenant and theref
 
 ![](https://www.lucidchart.com/publicSegments/view/e9e88568-f6a7-4197-9907-b0e3c91e295b/image.png)
 
-## Rights needed
-|Name|Right type|Type|Description|Why do we need it|Required|
-|---|---|---|---|---|---|
-|Directory.Read.All|Azure Active Directory|Application|Allows the app to read data in your organization's directory, such as users, groups and apps.|Needed to list all [group memberships](https://docs.microsoft.com/en-us/graph/api/group-list-transitivememberof?view=graph-rest-1.0&tabs=http) of a user.|Yes|
-|Group.ReadWrite.All|Azure Active Directory|Application|Allows the app to create groups and read all group properties and memberships on behalf of the signed-in user.|Needed so we can add new users to existing groups. Also for every recource group/farm, desktop.studio will create an AAD group. If you delete the recource group again, the AAD group will also be deleted.|Yes|
-|openid|Azure Active Directory|Delegated|Allows users to sign in to the app with their work or school accounts and allows the app to see basic user profile information.|Needed for user login.|Yes|
-|User.Read.All|Azure Active Directory|Delegated|Allows the app to read the full set of profile properties, reports, and managers of other users in your organization, on behalf of the signed-in user.|Needed so the user can list all users and assign permissions within desktop.studio . This also allows us to get the user details during login.|Yes|
-|User.ReadWrite.All|Azure Active Directory|Application|Allows the app to create and delete users as well as reset user passwords on behalf of the signed-in user.|This is needed if you want to be able to create/change/delete users via the desktop.studio app.|No|
-|AppRoleAssignment. ReadWrite.All|Azure Active Directory|Application|Allows the app to assign a user or a group to an application. Role assingments may be created, read, updated, and deleted.|Needed to assing virtual machine login roles on resource group level for AAD joined machines (instead of Azure AD Domain Service).[Klick here for more info.](https://docs.microsoft.com/en-us/graph/api/resources/approleassignment?view=graph-rest-beta)|Yes|
+## Azure Active Directory Rights needed
+|Name|Type|Description|Why do we need it|Required|
+|---|---|---|---|---|
+|Directory.Read.All|Application|Allows the app to read data in your organization's directory, such as users, groups and apps, without a signed-in user.|Needed to list all [group memberships](https://docs.microsoft.com/en-us/graph/api/group-list-transitivememberof?view=graph-rest-1.0&tabs=http) of a user.|Yes|
+|Group.ReadWrite.All|Application|Allows the app to create groups, read and update group memberships, and delete groups. Also allows the app to read and write calendar, conversations, files, and other group content for all groups. All of these operations can be performed by the app without a signed-in user.|Needed to add new users to existing groups. Also for every new recource group/farm the user creates in desktop.studio, the app will create an AAD group. If the recource group/farm is deleted again, the AAD group will also be deleted.|Yes|
+|openid|Delegated|Allows users to sign in to the app with their work or school accounts and allows the app to see basic user profile information.|Needed for user login.|Yes|
+|User.Read.All|Delegated|Allows the app to read the full set of profile properties, reports, and managers of other users in your organization, on behalf of the signed-in user.|Needed to list all users and assign permissions within desktop.studio. This also allows the app to get the user details during login.|Yes|
+|User.ReadWrite.All|Application|Allows the app to read and write the full set of profile properties, group membership, reports and managers of other users in your organization, without a signed-in user. Also allows the app to create and delete non-administrative users. Does not allow reset of user passwords.|This is needed to be able to create/change/delete users via the desktop.studio app.|No|
+|AppRoleAssignment. ReadWrite.All|Application|Allows the app to assign a user or a group to an application. Role assingments may be created, read, updated, and deleted.|Needed to assing virtual machine login roles on resource group level for AAD joined machines (instead of Azure AD Domain Service).[Klick here for more info.](https://docs.microsoft.com/en-us/graph/api/resources/approleassignment?view=graph-rest-beta)|Yes|
 
 For a more details on these rights visit [Azure permission reference](https://docs.microsoft.com/en-us/graph/permissions-reference).
 
