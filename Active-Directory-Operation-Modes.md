@@ -1,4 +1,5 @@
 # Overview
+![](https://www.lucidchart.com/publicSegments/view/70acc1b3-3f8b-402c-acb9-809924776299/image.png)
 
 # Active Directory Operation Modes
 desktop.studio can be run in multiple different configruation regarding Active Directory. If the users are located in a local Active Directory, a AD Connect Service is required.
