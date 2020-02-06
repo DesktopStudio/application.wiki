@@ -49,3 +49,20 @@ Details for desktop.studio
 - virtual Network
 - AADS (if applicable)
 
+
+
+- Company Name
+- Prefix
+- TenantID
+- ApplicationID
+- ApplicationSecret
+- SubscriptionID
+- login Domains ["desktop.studio", "desktop.ch", "desktop.com"]
+- AADS Domain
+
+- Locations: westeurope 
+https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.documents.locationnames?view=azure-dotnet
+
+- vNet Resource Group
+- Subnet Name
+- vNet name
