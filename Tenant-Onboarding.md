@@ -11,8 +11,13 @@ All the customer's resources are located within the customer's tenant and theref
 ![](https://www.lucidchart.com/publicSegments/view/e9e88568-f6a7-4197-9907-b0e3c91e295b/image.png)
 
 ## Rights needed
-|Name|Right type|Description|Why do we need it|
-|---|---|---|---|
-|Group ReadWrite All|Azure Active Directory|Bla|Bla|
+|Name|Right type|Type|Description|Why do we need it|
+|---|---|---|---|---|
+|AppRoleAssignment.ReadWrite.All|Azure Active Directory|Application|Bla|Bla|
+|Directory.Read.All|Azure Active Directory|Application|Bla|Bla|
+|Group.ReadWrite.All|Azure Active Directory|Application|Bla|Bla|
+|openid|Azure Active Directory|Delegated|Bla|Bla|
+|User.Read|Azure Active Directory|Delegated|Bla|Bla|
+|User.ReadWrite.All|Azure Active Directory|Application|Bla|Bla|
 
 ## Tenant configuration
