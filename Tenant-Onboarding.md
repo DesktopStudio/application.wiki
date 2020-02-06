@@ -11,7 +11,7 @@
 **Step 4:** Make sure to save the secrets value somewhere else. This needs to be forwarded to desktop.studio. The value can only be accessed druing the registration processes!
 ![](https://www.lucidchart.com/publicSegments/view/6e8903cf-7bd0-4677-85a5-652584ed583b/image.png)
 
-**Step 5:** Click on "API permissions" and select "Add a permission". All required Permissions can be found in the "Microsoft Graph". Add all permissions required under "Azure Active Directory Rights Needed" as mentioned earlier on this page. Make sure to chose correctly between "Delegated permissions" and "Application permissions" exactly as stated under "Azure Active Directory Rights Needed".
+**Step 5:** Click on "API permissions" and select "Add a permission". All required Permissions can be found in the "Microsoft Graph". Add all permissions required under "Rights Management" -> "Azure Active Directory Rights Needed". Make sure to chose correctly between "Delegated permissions" and "Application permissions" exactly as stated under "Azure Active Directory Rights Needed".
 ![](https://www.lucidchart.com/publicSegments/view/b9f33afe-7ff5-49f3-9636-a1f9d5860dcd/image.png)
 The permissions overview has to look like this, once you are finished:
 ![](https://www.lucidchart.com/publicSegments/view/158e347f-e81e-4073-955e-407f292c2416/image.png)
