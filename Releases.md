@@ -9,3 +9,6 @@ The Application deployment has been completely revised. It is now includes the f
 
 ### Action needed by customer
 None
+
+# Older Releases
+For information about older releases, please contact support@desktop.studio
