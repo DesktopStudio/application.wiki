@@ -1,7 +1,7 @@
 # Release 20-02-15
 _**Planned Release Date: 15. Feb. 2020**_
 ### New Features
-#### Completly revised Applicatoin Deployment
+##### Completly revised Applicatoin Deployment
 The Application deployment has been completely revised. It is now includes the following features
 * Support for Linux and Windows
 * Definition of installation Parameters like license server etc. is now possible on global and on VM level
