@@ -5,3 +5,5 @@
 
 ***
 
+![](https://www.flutlicht.biz/wp-content/uploads/2013/09/linkedIn-fuer-unternehmen-nutzen-Logo-745x202.png)
+[desktop.studio on LinkedIn](https://www.linkedin.com/company/desktop-studio-linkedin)
