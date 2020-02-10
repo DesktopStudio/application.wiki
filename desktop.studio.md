@@ -1,8 +1,8 @@
 ## Welcome at desktop.studio github repository 
 
 ### quick access 
-* [latest Updates / Releases ](https://github.com/DesktopStudio/application/wiki/Releases)
-* [tenant onboarding](https://github.com/DesktopStudio/application/wiki/Tenant-Onboarding)
+* [Latest Updates / Releases ](https://github.com/DesktopStudio/application/wiki/Releases)
+* [Tenant onboarding](https://github.com/DesktopStudio/application/wiki/Tenant-Onboarding)
 * [Roadmap](https://github.com/DesktopStudio/application/projects/1)
 
 ### Documentation
@@ -11,6 +11,12 @@ Get an overview of all functions of desktop.studio. documentation is only kept u
 ### [Active Directory](https://github.com/DesktopStudio/application/wiki/Active-Directory)
 Find out how you can combine desktop.studio with your existing user administration (Active Directory)
 
-[Network](https://github.com/DesktopStudio/application/wiki/Network) 
+### [Network](https://github.com/DesktopStudio/application/wiki/Network) 
 Learn how you can integrate desktop.studio into your local network  
+
+### [Rights Management](https://github.com/DesktopStudio/application/wiki/Rights-Management)
+Understand how desktop.studio manages your Azure Cloud environment
+
+### [Frequently Ask Questions](https://github.com/DesktopStudio/application/wiki/FAQ)  
+See what questions other customers / users have already asked 
 
