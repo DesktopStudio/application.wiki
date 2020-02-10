@@ -15,7 +15,7 @@ Get an overview of all functions of desktop.studio. documentation is only kept u
 * [Rights Management, understand how desktop.studio manages your Azure Cloud environment](https://github.com/DesktopStudio/application/wiki/Rights-Management)
 
 
-* [Frequently Ask Questions, See what questions other customers / users have already asked](https://github.com/DesktopStudio/application/wiki/FAQ) 
+* [Frequently Ask Questions, see what questions other customers / users have already asked](https://github.com/DesktopStudio/application/wiki/FAQ) 
 
 ### Frontend / Webportal app.desktop.studio
 * [User GUI](https://desktop.studio/interface/user-interface)
