@@ -8,7 +8,7 @@
 ### Documentation
 Get an overview of all functions of desktop.studio. documentation is only kept up-to-date on this github repository. for new information please visit this page frequently. 
 
-[Active Directory](https://github.com/DesktopStudio/application/wiki/Active-Directory)
+### [Active Directory](https://github.com/DesktopStudio/application/wiki/Active-Directory)
 Find out how you can combine desktop.studio with your existing user administration (Active Directory)
 
 [Network](https://github.com/DesktopStudio/application/wiki/Network) 
