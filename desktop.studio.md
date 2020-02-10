@@ -12,14 +12,12 @@ Get an overview of all functions of desktop.studio. documentation is only kept u
 Find out how you can combine desktop.studio with your existing user administration (Active Directory)
 
 [Network](https://github.com/DesktopStudio/application/wiki/Network) 
-
 Learn how you can integrate desktop.studio into your local network  
 
 [Rights Management](https://github.com/DesktopStudio/application/wiki/Rights-Management)
-
 Understand how desktop.studio manages your Azure Cloud environment
 
-[Frequently Ask Questions](https://github.com/DesktopStudio/application/wiki/FAQ)  
+[Frequently Ask Questions](https://github.com/DesktopStudio/application/wiki/FAQ)
 See what questions other customers / users have already asked 
 
 ### Frontend / Webportal app.desktop.studio
