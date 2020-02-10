@@ -8,17 +8,14 @@
 ### Documentation
 Get an overview of all functions of desktop.studio. documentation is only kept up-to-date on this github repository. for new information please visit this page frequently. 
 
-* [Active Directory](https://github.com/DesktopStudio/application/wiki/Active-Directory)
-Find out how you can combine desktop.studio with your existing user administration (Active Directory)
+* [Active Directory, find out how you can combine desktop.studio with your existing user administration (Active Directory)](https://github.com/DesktopStudio/application/wiki/Active-Directory)
 
-[Network](https://github.com/DesktopStudio/application/wiki/Network) 
-Learn how you can integrate desktop.studio into your local network  
+* [Network, learn how you can integrate desktop.studio into your local network](https://github.com/DesktopStudio/application/wiki/Network)   
 
-[Rights Management](https://github.com/DesktopStudio/application/wiki/Rights-Management)
-Understand how desktop.studio manages your Azure Cloud environment
+* [Rights Management, understand how desktop.studio manages your Azure Cloud environment](https://github.com/DesktopStudio/application/wiki/Rights-Management)
 
-[Frequently Ask Questions](https://github.com/DesktopStudio/application/wiki/FAQ)
-See what questions other customers / users have already asked 
+
+* [Frequently Ask Questions, See what questions other customers / users have already asked](https://github.com/DesktopStudio/application/wiki/FAQ) 
 
 ### Frontend / Webportal app.desktop.studio
 * [User GUI](https://desktop.studio/interface/user-interface)
