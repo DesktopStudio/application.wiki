@@ -1,6 +1,6 @@
 ## Welcome at desktop.studio github repository 
 
-### quick access 
+### Quick access 
 * [Latest Updates / Releases ](https://github.com/DesktopStudio/application/wiki/Releases)
 * [Tenant onboarding](https://github.com/DesktopStudio/application/wiki/Tenant-Onboarding)
 * [Roadmap](https://github.com/DesktopStudio/application/projects/1)
