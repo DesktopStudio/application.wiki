@@ -19,6 +19,6 @@ Get an overview of all functions of desktop.studio. documentation is only kept u
 * [Frequently Ask Questions, see what questions other customers / users have already asked](https://github.com/DesktopStudio/application/wiki/FAQ) 
 
 ### Frontend / Webportal app.desktop.studio
-* [See all Features (Videos)](https://desktop.studio/interface/features)
+* [All Features (Videos)](https://desktop.studio/interface/features)
 * [User GUI](https://desktop.studio/interface/user-interface)
 * [Admin Site](https://desktop.studio/interface/admin-interface)
