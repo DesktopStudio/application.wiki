@@ -25,6 +25,7 @@ The permissions overview has to look like this, once you are finished:
 
 # Register Compute in Subscription
 To be able to setup virtual machines in the subscription, the subscription must be registered to `Microsoft.Compute`. Press `register` under Subscription -> Resource Providers -> Microsoft.Compute
+
 ![](https://www.lucidchart.com/publicSegments/view/7f3942b6-250d-46f1-9c2f-81ea1a8ca148/image.png)
 
 # Details needed by desktop.studio
