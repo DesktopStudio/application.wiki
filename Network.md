@@ -11,3 +11,8 @@ Remote Desktop connections to the virtual machines running on Azure should be ex
 
 ## Site to Site VPN
 There are many Use Cases where the Machines running on Azure need to access local resources like license Servers or Storage Accounts. For these cases it makes sense to create a VPN tunnel between the local datacenter and the virtual Network on Azure.
+
+## Connection via private IP
+If a VPN tunnel between the client's location and the Azure virtual Network is present, desktop.studio establishes a direct RDP session to the VMs private IP address.
+
+![](https://www.lucidchart.com/publicSegments/view/4defbacb-f6f7-453a-aec4-0ba78a707526/image.png)
