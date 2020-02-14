@@ -8,7 +8,8 @@ The Application deployment has been completely revised. It is now includes the f
 * Besides the public packed Applications provided by desktop.studio, every customer can now have his own packaged applications uploaded and made available only for him.
 ### User Centric instances
 With this Feature, Farm Templates can be defined. A VM template can optionally be assigned to the Farm Template. For every user who is assigned to a such a Farm Template, an own Farm is created and if defined, a VM is created within said Farm. This enables easy administration of User centered Farms where every user has his own farm with his own vms. 
-
+### Direct connection through VPN
+While estabishing the RDP connection, desktop.studio now automatically detects whether the Azure VM is accessible through its private Address.
 ## Action needed by customer
 None
 
