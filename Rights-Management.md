@@ -18,7 +18,7 @@ All the customer's resources are located within the customer's tenant and theref
 |openid|Delegated|Allows users to sign in to the app with their work or school accounts and allows the app to see basic user profile information.|Needed for user login.|Yes|
 |User.Read.All|Delegated|Allows the app to read the full set of profile properties, reports, and managers of other users in your organization, on behalf of the signed-in user.|Needed to list all users and assign farm-permissions within desktop.studio. This also allows the app to get the user details during login.|Yes|
 |User.ReadWrite.All|Application|Allows the app to read and write the full set of profile properties, group membership, reports and managers of other users in your organization, without a signed-in user. Also allows the app to create and delete non-administrative users. Does not allow reset of user passwords.|Needed to be able to create/change/delete users via the desktop.studio app.|No|
-|AppRoleAssignment. ReadWrite.All|Application|Allows the app to assign a user or a group to an application. Role assingments may be created, read, updated, and deleted.|Needed to assing virtual machine login roles on resource group level for AAD joined machines (instead of Azure AD Domain Services). [Klick here for more info.](https://docs.microsoft.com/en-us/graph/api/resources/approleassignment?view=graph-rest-beta)|Yes|
+
 
 For a more details on these rights visit [Azure permission reference](https://docs.microsoft.com/en-us/graph/permissions-reference).
 
