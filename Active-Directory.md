@@ -18,7 +18,7 @@ The AADS Service causes additional costs.
 ### Requirements
 * The virtual Network provided to desktop.studio needs be able to reach the Domain Controllers
 * desktop.studio needs the credentials of an Account which has the permission to join Machines to ADDS.
-* If there is an AD Connect, Password Hash Synchronization needs to be enabled. [Tutorial: Enable password synchronization in Azure Active Directory Domain Services for hybrid environments](https://docs.microsoft.com/en-us/azure/active-directory-domain-services/tutorial-configure-password-hash-sync)
+* If there is an AD Connect, Password Hash Synchronization needs to be enabled. [Tutorial: Enable password synchronization in Azure Active Directory Domain Services for hybrid environments](https://docs.microsoft.com/en-us/azure/active-directory-domain-services/tutorial-configure-password-hash-sync#enable-synchronization-of-password-hashes)
 ### Effects
 All Machines are automatically AD joined.
 
