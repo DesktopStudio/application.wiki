@@ -1,3 +1,21 @@
+# Release 20-03-13
+_**Planned Release Date: 13. Mar. 2020**_
+### New Features
+#### Local Admin Group
+There is a new Group in desktop.studio: Local Admin. Members of this groups are automatically assigned local Administrator rights on the virtual Machines in the respective Farm. This Feature is applies only to new virtual Machines.
+#### App Streaming
+In Addition to Desktop Streaming, the Streaming of individual Applications is now possible as well. Please contact desktop.studio Support if you want to know which packaged Applications are ready for Application Streaming.
+#### New VM Status
+There is a new VM Status. During the start and stop Phase on Azure the VM can switch to the "update" stage where it can remain for several minutes. desktop.studio now reflects this stage to keep the user up to date of what is happening on Azure.
+#### Automatic cluster connection
+Ansys Clusters can now be connected to an individual Master Machine through one click.
+## Action needed by customer
+None
+
+### Bug Fixes
+#### Timezone
+The Timezone should now reflect the settings made in desktop.studio
+
 # Release 20-02-15
 _**Planned Release Date: 15. Feb. 2020**_
 ### New Features
