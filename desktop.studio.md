@@ -2,6 +2,7 @@
 
 ### Quick access 
 * [Latest Updates / Releases ](https://github.com/DesktopStudio/application/wiki/Releases)
+* [Automatic Setup](https://github.com/DesktopStudio/application/wiki/Automatic-Setup)
 * [Tenant onboarding](https://github.com/DesktopStudio/application/wiki/Tenant-Onboarding)
 * [Roadmap](https://github.com/DesktopStudio/application/projects/1)
 * [All Pages](https://github.com/DesktopStudio/application/wiki)
