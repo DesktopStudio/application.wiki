@@ -1,0 +1,9 @@
+Learn in the following 3 videos how to create desktop.studio and the necessary Azure environment automatically in a few steps.
+
+https://www.youtube.com/playlist?list=PLanIAOec7atiyvy5iiTYtSLi639PqlVlV[Youtube Playlist]
+
+https://youtu.be/ntJ45nSzyWY[-  Onboarding part 1, automated setup and configuration of the Azure Tenant and registration of desktop.studio ]
+
+https://youtu.be/__CH2j7OizY[- Onboarding part 2, first login to desktop.studio and create resources ]
+
+https://youtu.be/r_exl3F3izs[- Onboarding part 3, connecting to the newly created resources]
