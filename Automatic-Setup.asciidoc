@@ -1,4 +1,6 @@
-Learn in the following 3 videos how to create desktop.studio and the necessary Azure environment automatically in a few steps.
+Automatic installation of desktop.studio and configuration of your Azure Tenant 
+
+Learn in the following 3 videos how to create desktop.studio and the necessary Azure environment automatically in a few steps. In this series Andreas Dim, head of development of desktop.studio, explains how easy it is to create an Azure Tenant and connect it to desktop.studio. And thus provide your customers or employees with a complete Windows Virtual Desktop (WVD) environment within a few hours.
 
 https://www.youtube.com/playlist?list=PLanIAOec7atiyvy5iiTYtSLi639PqlVlV[Youtube Playlist]
 
@@ -7,3 +9,5 @@ https://youtu.be/ntJ45nSzyWY[-  Onboarding part 1, automated setup and configura
 https://youtu.be/__CH2j7OizY[- Onboarding part 2, first login to desktop.studio and create resources ]
 
 https://youtu.be/r_exl3F3izs[- Onboarding part 3, connecting to the newly created resources]
+
+For specific configurations, the environment can also be created via the manual step by step tutorial. Further information: https://github.com/DesktopStudio/application/wiki/Tenant-Onboarding
