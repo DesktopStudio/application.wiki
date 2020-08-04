@@ -1,0 +1,1 @@
+This manual describes the functionality of the desktop.studio App from the prespective of an 
