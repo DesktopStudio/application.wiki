@@ -4,4 +4,4 @@ This manual will show you how to use the basic functiuonalities of the desktop.s
 
 ## 1. Getting Started
 First open your internet browser. In general, any browser can be used, but we recommend using [Google Chrom](https://www.google.com/intl/en/chrome/) or [Microsoft Edge](https://www.microsoft.com/en-us/edge) for an optimized experiance. The go to [app.desktop.studio](https://app.desktop.studio/) or open the URL you have received from your administrator.
-![1](https://app.lucidchart.com/documents/view/989473b3-aa8a-44db-9068-09db2abf8869/0_0)
+![1](https://app.lucidchart.com/publicSegments/view/e5f157ff-4e7e-44f0-89c4-49d2285b7ad9/image.png)
