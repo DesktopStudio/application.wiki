@@ -34,3 +34,6 @@ If you selected to install Windows application on your VM prior, you will only b
 ![17](https://app.lucidchart.com/publicSegments/view/79c97c88-6706-4de2-a148-bde5a907394f/image.png)
 At last, you can chose to add additional disk space. This might be interesting in case you want to create a standalone VM without access to a centralized data share. Note, that this additional storage will show up as separate unpartioned disk in Windows. So you will need to manually partion it and it is not part of the OS-disk. To change the size of the OS-disk which has a standard of 127GB, please contact your cloud administrator. Once you decided about additional disk space click "Create" to create your new VM.
 ![18](https://app.lucidchart.com/publicSegments/view/34b5a679-df37-4254-adb6-43fcf51db8c8/image.png)
+The new VM will now show up in your Farm with the "VM is added" status. It usually takes around 20-30 minutes to set up. This time may increase sginificantly if you chose to deploy many large applications via desktop.studio on this VM.
+![19](https://app.lucidchart.com/publicSegments/view/192cce10-e60b-4f61-b683-092369f17c8b/image.png)
+
