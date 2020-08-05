@@ -2,8 +2,9 @@ This manual describes the functionality of the desktop.studio App from the presp
 
 The following topics will be covered:
 1. Creating a Virtual Machine
-2. Creating a Predefined Service Machine
-3. Creating a High Performance Cluster
+2. Managing a Virtual Machine
+3. Creating a Predefined Service Machine
+4. Creating a High Performance Cluster
 
 ## 1. Creating a Virtual Machine
 Join the Farm, where you want to create a new virtual machine.
@@ -37,3 +38,15 @@ At last, you can chose to add additional disk space. This might be interesting i
 The new VM will now show up in your Farm with the "VM is added" status. It usually takes around 20-30 minutes to set up. This time may increase sginificantly if you chose to deploy many large applications via desktop.studio on this VM.
 ![19](https://app.lucidchart.com/publicSegments/view/192cce10-e60b-4f61-b683-092369f17c8b/image.png)
 
+## 2. Managing a Virtual Machine
+Once your VM is created you have several options to monitor and managed your machine via desktop.studio.
+### Start & Connect
+The dauflt tab shown for each VM is "Start & Connect". Here you can start, stop and connect to the VM (check out the [User-Manual](https://github.com/DesktopStudio/application/wiki/Manual-for-Users) for more info) and also see the current status of the VM in bottom right corner.
+![20](https://app.lucidchart.com/publicSegments/view/230cb8b5-1cc0-4680-8ff6-04869f439794/image.png)
+### Connected users
+In the "Connected users" tab, you can find some basic short term statistics about the running time of the VM and about connect users. The tab also shows the number of currently connected users, their user names and their current status. As a Farm Administrator you have the option to open a support session with each connected user (please check out "Support Connected Users" later in this manual) or disconnect a current user session by clicking the red "X" next the user name. Be carefull with this option, as it will end the user session and all un-saved progress of this user will be lost.
+![21](https://app.lucidchart.com/publicSegments/view/bf7d2530-bb73-4247-aae6-8d72d6c80d6e/image.png)
+### Manage applications
+All applications, which were installed via desktop.studio on this VM, are shown here. As Farm Administrator you have the option to add additional applications from the desktop.studio app library (see "Creating a Virtual Machine" earlier in this manual for more info). Please note that the VM must be started for applications to be installed via desktop.studio and we highly recommend to have no active user sessions during deployment, to avoid complications with the installation. You can also remove application from the list of installed applications by clicking the red "X" next to the application name. THIS WILL NOT DE-INSTALL THE APPLICATION! It is only meant in case you manually deinstalled an application on the VM and want to re-deploy it via desktop.studio.
+![22](https://app.lucidchart.com/publicSegments/view/ec0548a6-bf66-4957-9a59-a08821c9ae28/image.png)
+### Manage hardware
