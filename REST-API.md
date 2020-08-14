@@ -24,13 +24,18 @@ action: respective action
 |userPrimaryName|string|needs to be a valid and registered email|john.walter@bigcorp.com|true|
 |autogenPW|bool|Shall PW be autocreated?|true|true|
 |password|string|min 15 chars (letters **and **numbers **and **symbols, **no **parts of username|Passw0rd$|if autogenPW == false|
-|createSSO|string|Shall SSO PW be created?|true|true|
+|createSSO|bool|Shall SSO PW be created?|true|true|
 
 
 ```
 {
 action: "createUser",
-
+prename: "John",
+surname: "Walter",
+userPrimaryName: "john.walter@bigcorp.com",
+autogenPW: false,
+password: "Passw0rd$",
+createSSO: true
 }
 ```
 
