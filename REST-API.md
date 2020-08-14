@@ -16,7 +16,7 @@ action: respective action
 ## REST Calls
 ### Create new User
 #### Request
-|Name|Type|Description|Value|Required|
+|Name|Type|Description|Value (Example)|Required|
 |---|---|---|---|---|
 |action|string||createUser|true|
 |prename|string||John|true|
