@@ -15,6 +15,12 @@ action: respective action
 
 ## REST Calls
 ### Create new User
+|Name|Type|Description|value|
+|---|---|---|---|
+|action|string||createUser|
+|prename|string||John|
+|surname|string||Walter|
+|password|string|min 15 chars (letters **and **numbers **and **symbols|
 ```
 {
 action: "createUser",
