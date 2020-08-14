@@ -29,6 +29,8 @@ action: respective action
 
 ```
 {
+tenantId: 123,
+timestamp: 1597409907932,
 action: "createUser",
 prename: "John",
 surname: "Walter",
