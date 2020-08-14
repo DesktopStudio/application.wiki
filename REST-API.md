@@ -15,15 +15,30 @@ action: respective action
 
 ## REST Calls
 ### Create new User
-|Name|Type|Description|value|
-|---|---|---|---|
-|action|string||createUser|
-|prename|string||John|
-|surname|string||Walter|
-|password|string|min 15 chars (letters **and **numbers **and **symbols|
+#### Request
+|Name|Type|Description|Value|Required|
+|---|---|---|---|---|
+|action|string||createUser|true|
+|prename|string||John|true|
+|surname|string||Walter|true|
+|userPrimaryName|string|needs to be a valid and registered email|john.walter@bigcorp.com|true|
+|autogenPW|bool|Shall PW be autocreated?|true|true|
+|password|string|min 15 chars (letters **and **numbers **and **symbols, **no **parts of username|Passw0rd$|if autogenPW == false|
+|createSSO|string|Shall SSO PW be created?|true|true|
+
+
 ```
 {
 action: "createUser",
 
+}
+```
+
+#### Response
+```
+{
+userPrimaryName: "john.walter@bigcorp.com",
+password: "Passw0rd$",
+ssopassword: "lcyvqwern"
 }
 ```
