@@ -4,7 +4,8 @@ The following topics will be covered:
 1. Creating a Virtual Machine
 2. Managing a Virtual Machine
 3. Creating a Predefined Service Machine
-4. Creating a High Performance Cluster
+4. Storage Administartion and User Access
+5. Creating a High Performance Cluster
 
 ## 1. Creating a Virtual Machine
 Join the Farm, where you want to create a new virtual machine.
@@ -55,4 +56,5 @@ The "Manage hardware" tab shows you the name of the spcific VM, its hardware spe
 ### Manage shutdown timers
 In the "Manage shutdown timers" tab, you find all available shut down timers for this machine. To activate one of them, set the switch next to it to "ON", specify the time and klick the "Save Changes" botton. The "No user online" shutdown timer will shut down the VM automatically if no user is online on the machine for the spcified amount of time. The "Disconnected users" shutdown timer will shut down the VM automatically if no active user session has been on the machine for the sleceted time. The "CPU usage-based" shutdown timer will shutdown the VM, if no user session is active on the machine and its CPU usage has been constantly under the definded threshold for the defined amount of time. This can be helpfull when runnin CPU based simulations. The "Idel Users" logodd timer, will automatically end user sessions, where no user input was registered for the specified amount of time.
 ![24](https://app.lucidchart.com/publicSegments/view/7d3542c9-85f6-4b43-adfc-7887dfcdb0d9/image.png)
-
+### Workplace settings
+The last tab, "Workplace settings", gives you the option to add a description to your VM, which would be visible
