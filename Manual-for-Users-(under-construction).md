@@ -3,9 +3,8 @@ This manual will show you how to use the basic functiuonalities of the desktop.s
 2. Login Process
 
 ## 1. Getting Started
-First open your internet browser. In general, any browser can be used, but we recommend using [Google Chrom](https://www.google.com/intl/en/chrome/) or [Microsoft Edge](https://www.microsoft.com/en-us/edge) for an optimized experiance. The go to [app.desktop.studio](https://app.desktop.studio/) or open the URL you have received from your administrator.
+First open your internet browser. In general, any browser can be used, but we recommend using [Google Chrom](https://www.google.com/intl/en/chrome/) or [Microsoft Edge](https://www.microsoft.com/en-us/edge) for an optimized experiance. Then go to [app.desktop.studio](https://app.desktop.studio/) or open the URL you have received from your administrator. Here you should see the login window.
 ![1](https://app.lucidchart.com/publicSegments/view/a0370505-bf72-4555-885d-836340476644/image.png)
-Here you should see the login window.
 
 ## 2. Login Process
 Enter your desktop.studio login credentials. For most users this will be your standard Microsoft/Office365 login credentials. If you are not sure, what your login creditials are, contact your administrator. 
