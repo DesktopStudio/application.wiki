@@ -3,7 +3,7 @@ This manual describes the functionality of the desktop.studio App from the presp
 The following topics will be covered:
 1. Creating a Virtual Machine
 2. Managing a Virtual Machine
-3. Creating a Predefined Service Machine
+3. Creating and Administrating a Predefined Service Machine
 4. Storage Administartion and User Access
 5. Creating a High Performance Cluster
 
@@ -60,3 +60,16 @@ In the "Manage shutdown timers" tab, you find all available shut down timers for
 The last tab, "Workplace settings", gives you the option to add a description to your VM, which would be visible in the "Start & Connect" tab. Otherwise, it shows generall information about the VM and gives you the option to disable FsLogix user profiles for this VM, if you have it generally enabled (otherwise this can be ignored). Most importantly this tab gives you the option to delete the VM by clicking the "Delete VM" botton.
 ![25](https://app.lucidchart.com/publicSegments/view/8480cf51-7993-466b-af38-620aa243e954/image.png)
 
+## 3. Creating and Administrating a Predefined Service Machine
+### Creating a Predefined Service Machine
+Just like in a regular local network, you might want use a service or storage machine for your virtual network in desktop.studio to cover tasks like providing a centralized storage share for your VMs and/or using a license server, etc. desktop.studio gives you the option to setup a "Predefined Service Machine", which enables you to administer your storage share via the desktop.studio app. Generally we recommend to setup a service VM in a separte Farm, since user access is handled on farm level. This provides you with the possibility to only grant access to administors to connect to the service VM, since regular users usually do not need to access it. To create a predefiniend service VM, join the farm you want create a service VM in. 
+![26](https://app.lucidchart.com/publicSegments/view/07f47495-b6bb-4ade-8ca4-17ad3453dad8/image.png)
+Klick on "New Resource".
+![27](https://app.lucidchart.com/publicSegments/view/1107bd80-a6d1-47e0-b748-bc5876cd7926/image.png)
+Select "Predefined Service" and klick on "Next".
+![28](https://app.lucidchart.com/publicSegments/view/f078fc5b-4d0d-424c-9809-f14dacde6a17/image.png)
+Under "Select your Service" choose "Service VM with Storage". Other options are application specific and will not be covered in this guide. Provide a name for your service VM and choose the "Data Disk Size". Note that in Microsoft Azure the throughput of the disk depends on its size. Finally select the "VM Performance". Depending on your choice a the performance of your service VM will differ and so will the cost per hour. This can be espcially significant for service VMs, as you might want to have it running 24/7 to always guarantee access to the storage for your users. In most cases "Medium" performance will be completly adequate. Once you are happy with your selection, klick "Create".
+![29](https://app.lucidchart.com/publicSegments/view/89b41b10-ccaa-4c44-8895-50513c4429e5/image.png)
+### Administrating the Storage on your Predefined Service VM
+The main difference between a regular VM and a predefined service VM is "Storage Settings" tab. Here you can create a new storage share on the data disk of your service VM by giving it a name, selecting a drive letter which will be used to map the share to selected VMs afterwards and klicking the "Create new Storage" botton.
+![30](https://app.lucidchart.com/publicSegments/view/e936c8ec-a731-4233-b504-71486522a4e2/image.png)
