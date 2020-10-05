@@ -1,7 +1,7 @@
 This manual describes the functionality of the desktop.studio App from the prespective of a Farm Administrator. It will show you how to administer your virtual workplace with desktop.studio. If you are looking for a manual about the standard functionalities of desktop.studio, like e.g. logging in or starting an connecting to a virtual machine, please check out the [User-Manual](https://github.com/DesktopStudio/application/wiki/Manual-for-Users). If you are a Tenant Administartor 
 
 The following topics will be covered:
-[1. Creating a Virtual Machine](#1. Creating a Virtual Machine)
+[1. Creating a Virtual Machine](https://github.com/DesktopStudio/application/wiki/Manual-for-Farm-Admins-(under-construction)#1-creating-a-virtual-machine)
 2. Managing a Virtual Machine
 3. Creating and Administrating a Predefined Service Machine
 4. Storage Administartion and User Access
