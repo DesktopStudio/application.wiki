@@ -3,9 +3,8 @@ This guide is directed twoards administrators wanting to onboard a new tenant fr
 The following topics will be covered:  
 1. Microsoft Azure  
 1.1 Prerequisites  
-1.2 Adding the desktop.studio Service  
-1.3 The Onboarding Process  
-1.4 Choosing your Domain Type  
+1.2 Choosing the Domain Type  
+1.3 desktop.studio Service & Onboarding Process  
 2. Amazon AWS  
 3. Google Cloud  
 
@@ -35,7 +34,18 @@ Select the subscription you want to add to desktop.studio, klick on "Access cont
 ![6](https://app.lucidchart.com/publicSegments/view/4333e92a-64d1-41af-8e88-d8d2f1a9034d/image.png)
 Once you made sure, that your user has Global administrator rights in the Microsoft Tenant and Owner rights for the Azure Subscriptions, continue to the next step.
 
-## 1.2 Adding the desktop.studio Service  
+## 1.2 Choosing the Domain Type
+Before you can start the onboarding process you need to decide which type of domain you want to use for virtual machines in desktop.studio. Please note that this choice only affects how you connect to VMs setup via desktop.studio and not how you login to the desktop.studio App. You will have to selcet your choice when going though the onboarding process in 1.3. When setting up a desktop.studio tenant with Microsoft Azure there are 4 possibilities:
+* No Domain
+* Azure Active Directory
+* Azure AD Domain Services (recommended)
+* Local Domain
+Below you will find a quick summery of each option.
+
+### No Domain
+Choosing "No Domain" simply means that VMs setup via desktop.studio will not be automatically domain joined. This means all user will be connect to the 
+
+## 1.3 desktop.studio Service & Onboarding Process    
 In this step we will add the Enterprise application to your Azure tenant in charge of linking it with desktop.studio. Login to the [portal.azure.com](Azure portal) and go to the Azure "Marketplace".
 ![7](https://app.lucidchart.com/publicSegments/view/a42ae845-6917-420d-9370-780cd4b9ff28/image.png)
 Search the Azure Marketplace for "desktop.studio" and select the desktop.studio app.
