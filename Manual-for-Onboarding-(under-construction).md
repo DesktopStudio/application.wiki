@@ -38,6 +38,6 @@ Select the subscribtion you want to add to desktop.studio, klick on "Access cont
 # 2. Amazon AWS
 Coming soon!
 
-# 2. Google Cloud
+# 3. Google Cloud
 Coming soon!
 
