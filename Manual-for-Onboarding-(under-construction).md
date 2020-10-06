@@ -66,7 +66,9 @@ Next up you have to choose the Setup Type. If the Azure subscribtion you want to
 ![20](https://app.lucidchart.com/publicSegments/view/1ad6b5b5-9795-415c-a29f-fd02340bcd0b/image.png)
 Select the Azure subscribtion you want to use for desktop.studio.
 ![21](https://app.lucidchart.com/publicSegments/view/db74d089-df7a-48b1-87ae-dfa44a311803/image.png)
-
+Under "Select Domain Type" choose the type of domain you want to use for virtual machines in desktop.studio. For an optimized experiance we recommend using "Azure AD Domain Services". For more information on this topic check out 1.4 Choosing your Domain Type. Slecet your preffered "Domain Type" and click "Next".
+![22](https://app.lucidchart.com/publicSegments/view/1e86e1de-5083-4f54-8c1a-30365ec68783/image.png)
+desktop.studio provides administrators with the option of creating new user account from with the desktop.studio App. Under "Choose your primary Domain" you can decide domain these newly created users have. Creating user from within desktop.studio is completely optinal though and you can keep administering your users via the Azure Active Directory instead. All your Azure AD User (except guest users) automaticaly gain access to desktop.studio.
 
 
 
