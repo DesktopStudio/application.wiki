@@ -33,6 +33,41 @@ Second confirm the user has Owner Rights for the Azure Subscribtion you want onb
 ![5](https://app.lucidchart.com/publicSegments/view/d7e4eb49-bc4b-4123-a9b3-c779fd7eda4f/image.png)
 Select the subscribtion you want to add to desktop.studio, klick on "Access control" and select "Role assignments". This is where you should be able to find your User under the role of "Owner". If this is not the case, again contact your Azure Admin
 ![6](https://app.lucidchart.com/publicSegments/view/4333e92a-64d1-41af-8e88-d8d2f1a9034d/image.png)
+Once you made sure, that your user has Global administrator rights in the Microsoft Tenant and Owner rights for the Azure Subscribtions, continue to the next step.
+
+## 1.2 Adding the desktop.studio Service  
+In this step we will add the Enterprise application to your Azure tenant in charge of linking it with desktop.studio. Login to the [portal.azure.com](Azure portal) and go to the Azure "Marketplace".
+![7](https://app.lucidchart.com/publicSegments/view/a42ae845-6917-420d-9370-780cd4b9ff28/image.png)
+Search the Azure Marketplace for "desktop.studio" and select the desktop.studio app.
+![8](https://app.lucidchart.com/publicSegments/view/d2fbdf75-adbd-4d53-8b5b-63a6f05d83a8/image.png)
+Select your preffered pricing plan and click "Set up + subscribe". For more information about desktop.studio pricing visit [desktop.studio/pricing](desktop.studio/pricing).
+![9](https://app.lucidchart.com/publicSegments/view/e1ea5745-987a-4c46-a47a-096762967ecd/image.png)
+Choos the subscribtion you want use for desktop.studio, enter a name for the service and click "Review + subscribe".
+![10](https://app.lucidchart.com/publicSegments/view/17b6f036-d42d-4ec1-960e-757e59fc18eb/image.png)
+Click "Subscribe".
+![11](https://app.lucidchart.com/publicSegments/view/15d54740-b129-4164-8a37-e79cfcbdf4d3/image.png)
+Wait for Azure to configure your Saas subscribtion. This usually takes about a minute.
+![12](https://app.lucidchart.com/publicSegments/view/2eeb5a69-a381-4a2f-bea1-5080db4ecf8d/image.png)
+Once this process is finished, click "Configure account now".
+![13](https://app.lucidchart.com/publicSegments/view/3eb80368-b3f5-4078-8a89-37ba0dbe9bf6/image.png)
+This will open a new browser tab with the desktop.studio onboarding site. Here enter the admin user, you want to use for the onboarding process (see step 1.1 Prequisites) and click "Login".
+![14](https://app.lucidchart.com/publicSegments/view/e4b828a9-36ac-4563-9c2d-af7a0a501df0/image.png)
+You might have to login again using the Microsoft credentials. Afterwards you are presented with the permission request for the desktop.studio onboarding process. Mark "Constent on behalf of your organization" and click "Accept".
+![15](https://app.lucidchart.com/publicSegments/view/4481bd3a-4041-4f2d-8758-482000c09f67/image.png)
+You are forwarded once again to the onboarding process. Here click on "Enable Application!" and then on "Open consent window!".
+![16](https://app.lucidchart.com/publicSegments/view/7a3991a6-871f-443a-8ba0-0b14885fa6c6/image.png)
+You will once again have to select the correct admin user account.
+![17](https://app.lucidchart.com/publicSegments/view/41bcbbdb-87b7-4cf7-8e33-f6d4368f8162/image.png)
+Now you reach the permission request for the desktop.studio Service itself. Click "Accept".
+![18](https://app.lucidchart.com/publicSegments/view/7831a758-b212-4910-811e-10020b191915/image.png)
+You can close this browser tab and return to the tab of the onboarding process. It should automatically refresh until the onboarding process has registered that the permission request was accepted. Once the state is set to "granted", click "Next".
+![19](https://app.lucidchart.com/publicSegments/view/bb0715f0-f2c1-40b6-b159-60d4a99b90e6/image.png)
+Next up you have to choose the Setup Type. If the Azure subscribtion you want to deploy desktop.studio onto is new and does not include resources yet, choose "New Setup". If you have existing Azure resources like virtual machines or and Azure AD Domain Service in this subscribtion, you can choose "Integration" to integrate existing resources on this subscribtion into desktop.studio. Select the "Setup Type" and click "Next".
+![20](https://app.lucidchart.com/publicSegments/view/1ad6b5b5-9795-415c-a29f-fd02340bcd0b/image.png)
+Select the Azure subscribtion you want to use for desktop.studio.
+![21](https://app.lucidchart.com/publicSegments/view/db74d089-df7a-48b1-87ae-dfa44a311803/image.png)
+
+
 
 
 # 2. Amazon AWS
