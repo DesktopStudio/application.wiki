@@ -69,8 +69,18 @@ Select the Azure subscribtion you want to use for desktop.studio.
 Under "Select Domain Type" choose the type of domain you want to use for virtual machines in desktop.studio. For an optimized experiance we recommend using "Azure AD Domain Services". For more information on this topic check out 1.4 Choosing your Domain Type. Slecet your preffered "Domain Type" and click "Next".
 ![22](https://app.lucidchart.com/publicSegments/view/1e86e1de-5083-4f54-8c1a-30365ec68783/image.png)
 desktop.studio provides administrators with the option of creating new user account from with the desktop.studio App. Under "Choose your primary Domain" you can decide domain these newly created users have. Creating user from within desktop.studio is completely optinal though and you can keep administering your users via the Azure Active Directory instead. All your Azure AD User (except guest users) automaticaly gain access to desktop.studio.
-
-
+Select your "Main Domain" and click "Next".
+![23](https://app.lucidchart.com/publicSegments/view/49989192-a7fd-4813-83bc-1da0b3b977fc/image.png)
+Next up you have to select a first Microsoft Azure Datacenter Location to add to your desktop.studio tenant. When choosing a data center location two factors have to be considered:
+* Latency: The further the distance between your client PC and the data center the higher the potential latency you experiance on your virtual machines.
+* Availability of virtual machine: not every Azure data center offers the same virtual machines. For example while you might be temptet to choose a Swiss data center location, if your company is located in Switzerland due to latency reasons, Azure data centers in Switzerland do not offer VMs with GPUs attached to them. So the closest Azure center with GPU enabled VMs is located in West Europe.
+You can find more info about Azure datacenter locations under [azure.microsoft.com/global-infrastructure/geographies](azure.microsoft.com/global-infrastructure/geographies). You are able to add aditional Azure datacenter locations after onboarding. Choose your preffered "Location" and click "Next".
+![24](https://app.lucidchart.com/publicSegments/view/85f1c764-3eac-4233-bbce-7bf6296572f7/image.png)
+Under "Define virtual Network" you can choose the local IP range for the virtual network, which will be used by desktop.studio VMs. In case you have a local company network, which you may want to connect to desktop.studio via a VPN (virtual private network), we recommend selecting a different IP range for desktop.studio to avoid overlapping IPs. Select an "IP Range" and click "Next".
+![25](https://app.lucidchart.com/publicSegments/view/80628d73-9e15-4bb2-92b4-2a4dabe3dfe0/image.png)
+Finally you have to enter an email address where you will receive an email with the login credentials of your desktop.studio tenant admin user, once the onboarding process is finished. This mail address will also be used to send you critical information (i.e. potential maintanace windows, etc.) about the desktop.studio environment. Though can change this email address again inside desktop.studio at a later point. This is also where you have the possiblity to enter a voucher code if you have one. Enter the "email" and click "Setup desktop.studio!".
+![26](https://app.lucidchart.com/publicSegments/view/37465732-8d7c-4603-adbc-c1a99b82a9cf/image.png)
+Now the automized onboarding process will start an setup all necessary resources within your Azure subscribtion for desktop.studio. For an onboarding including an Azure AD Domain Services, this usually takes about 2 to 3 hours. Once the onboarding process is finished, you will receive a confirmation email with the login credentials for your desktop.studio superadmin user. Please reffer to the superadmin manual for more information.
 
 # 2. Amazon AWS
 Coming soon!
