@@ -39,8 +39,9 @@ Before you can start the onboarding process you need to decide which type of dom
 * No Domain
 * Azure Active Directory
 * Azure AD Domain Services (recommended)
-* Local Domain  
-Below you will find a quick summery of each option.
+* Local Domain 
+  
+Below you will find a quick summery of each option.  
 
 ### No Domain
 Choosing "No Domain" simply means that VMs setup via desktop.studio will not be automatically domain joined. This means all user will be connect to the 
