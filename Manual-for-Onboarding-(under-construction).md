@@ -13,14 +13,14 @@ The following topics will be covered:
 ## 1.1 Prerequisites  
 To make sure you are to add a new Microsoft Azure tenant to desktop.studio you need 3 things:
 * A Microsoft Tenant with a Azure Active Directory attached to it
-* A Microsoft Azure Subscribtion on said Tenant
-* An Admin User, who is Tenant Admin for the Tenant and has Owner Rights on the Subscribtion
+* A Microsoft Azure Subscription on said Tenant
+* An Admin User, who is Tenant Admin for the Tenant and has Owner Rights on the Subscription
 
-### Microsoft Tenant with Azure Active Directory & Azure Subscribtion
-If you do not have a Microsoft Tenant with an Azure Subscribtion yet, you get one from your ISV (Independant Software Vendor) or directly from Microsoft if you have a Microsft EA (Enterprise Agreement). Check out [azure.microsoft.com](azure.microsoft.com) for more information.
+### Microsoft Tenant with Azure Active Directory & Azure Subscription
+If you do not have a Microsoft Tenant with an Azure Subscribtion yet, you get one from your ISV (Independent Software Vendor) or directly from Microsoft if you have a Microsoft EA (Enterprise Agreement). Check out [azure.microsoft.com](azure.microsoft.com) for more information.
 
 ### Check if your Admin User has the correct permissions
-Before starting the onboarding process for desktop.studio it is vitaly to make sure, that the user you are using for the onboarding has the necessary permissions. First confirm the user is a global administrator for the Azure tenant. To do this, login in to the [portal.azure.com](Azure portal) and go to "Azure Active Directory".
+Before starting the onboarding process for desktop.studio it is vital to make sure, that the user you are using for the onboarding has the necessary permissions. First confirm the user is a global administrator for the Azure tenant. To do this, login in to the [portal.azure.com](Azure portal) and go to "Azure Active Directory".
 ![1](https://app.lucidchart.com/publicSegments/view/18ba03ec-42cf-46f6-b0a1-e876411d00ec/image.png)
 Klick on "Users".
 ![2](https://app.lucidchart.com/publicSegments/view/a89b75ef-dcb2-42a4-a49a-e14aba152724/image.png)
@@ -28,31 +28,31 @@ Klick on the user you want to use for the onboarding process.
 ![3](https://app.lucidchart.com/publicSegments/view/11839d82-9baa-4c24-84e8-0128a7c05e81/image.png)
 Klick on "Assigned roles".
 ![4](https://app.lucidchart.com/publicSegments/view/4630c600-5e6a-4cf1-b615-419e4e11fed0/image.png)
-Make sure one of the roles asigned to the user is "Global administrator". If this is not the case, contact your Azure Admin.  
-Second confirm the user has Owner Rights for the Azure Subscribtion you want onboard. Go to "Subscribtions" inside the Azure portal.
+Make sure one of the roles assigned to the user is "Global administrator". If this is not the case, contact your Azure Admin.  
+Second confirm the user has Owner Rights for the Azure Subscription you want onboard. Go to "Subscriptions" inside the Azure portal.
 ![5](https://app.lucidchart.com/publicSegments/view/d7e4eb49-bc4b-4123-a9b3-c779fd7eda4f/image.png)
-Select the subscribtion you want to add to desktop.studio, klick on "Access control" and select "Role assignments". This is where you should be able to find your User under the role of "Owner". If this is not the case, again contact your Azure Admin
+Select the subscription you want to add to desktop.studio, klick on "Access control" and select "Role assignments". This is where you should be able to find your User under the role of "Owner". If this is not the case, again contact your Azure Admin
 ![6](https://app.lucidchart.com/publicSegments/view/4333e92a-64d1-41af-8e88-d8d2f1a9034d/image.png)
-Once you made sure, that your user has Global administrator rights in the Microsoft Tenant and Owner rights for the Azure Subscribtions, continue to the next step.
+Once you made sure, that your user has Global administrator rights in the Microsoft Tenant and Owner rights for the Azure Subscriptions, continue to the next step.
 
 ## 1.2 Adding the desktop.studio Service  
 In this step we will add the Enterprise application to your Azure tenant in charge of linking it with desktop.studio. Login to the [portal.azure.com](Azure portal) and go to the Azure "Marketplace".
 ![7](https://app.lucidchart.com/publicSegments/view/a42ae845-6917-420d-9370-780cd4b9ff28/image.png)
 Search the Azure Marketplace for "desktop.studio" and select the desktop.studio app.
 ![8](https://app.lucidchart.com/publicSegments/view/d2fbdf75-adbd-4d53-8b5b-63a6f05d83a8/image.png)
-Select your preffered pricing plan and click "Set up + subscribe". For more information about desktop.studio pricing visit [desktop.studio/pricing](desktop.studio/pricing).
+Select your preferred pricing plan and click "Set up + subscribe". For more information about desktop.studio pricing visit [desktop.studio/pricing](desktop.studio/pricing).
 ![9](https://app.lucidchart.com/publicSegments/view/e1ea5745-987a-4c46-a47a-096762967ecd/image.png)
-Choos the subscribtion you want use for desktop.studio, enter a name for the service and click "Review + subscribe".
+Choose the subscription you want use for desktop.studio, enter a name for the service and click "Review + subscribe".
 ![10](https://app.lucidchart.com/publicSegments/view/17b6f036-d42d-4ec1-960e-757e59fc18eb/image.png)
 Click "Subscribe".
 ![11](https://app.lucidchart.com/publicSegments/view/15d54740-b129-4164-8a37-e79cfcbdf4d3/image.png)
-Wait for Azure to configure your Saas subscribtion. This usually takes about a minute.
+Wait for Azure to configure your SaaS subscription. This usually takes about a minute.
 ![12](https://app.lucidchart.com/publicSegments/view/2eeb5a69-a381-4a2f-bea1-5080db4ecf8d/image.png)
 Once this process is finished, click "Configure account now".
 ![13](https://app.lucidchart.com/publicSegments/view/3eb80368-b3f5-4078-8a89-37ba0dbe9bf6/image.png)
-This will open a new browser tab with the desktop.studio onboarding site. Here enter the admin user, you want to use for the onboarding process (see step 1.1 Prequisites) and click "Login".
+This will open a new browser tab with the desktop.studio onboarding site. Here enter the admin user, you want to use for the onboarding process (see step 1.1 Perquisites) and click "Login".
 ![14](https://app.lucidchart.com/publicSegments/view/e4b828a9-36ac-4563-9c2d-af7a0a501df0/image.png)
-You might have to login again using the Microsoft credentials. Afterwards you are presented with the permission request for the desktop.studio onboarding process. Mark "Constent on behalf of your organization" and click "Accept".
+You might have to login again using the Microsoft credentials. Afterwards you are presented with the permission request for the desktop.studio onboarding process. Mark "Constant on behalf of your organization" and click "Accept".
 ![15](https://app.lucidchart.com/publicSegments/view/4481bd3a-4041-4f2d-8758-482000c09f67/image.png)
 You are forwarded once again to the onboarding process. Here click on "Enable Application!" and then on "Open consent window!".
 ![16](https://app.lucidchart.com/publicSegments/view/7a3991a6-871f-443a-8ba0-0b14885fa6c6/image.png)
@@ -62,30 +62,29 @@ Now you reach the permission request for the desktop.studio Service itself. Clic
 ![18](https://app.lucidchart.com/publicSegments/view/7831a758-b212-4910-811e-10020b191915/image.png)
 You can close this browser tab and return to the tab of the onboarding process. It should automatically refresh until the onboarding process has registered that the permission request was accepted. Once the state is set to "granted", click "Next".
 ![19](https://app.lucidchart.com/publicSegments/view/bb0715f0-f2c1-40b6-b159-60d4a99b90e6/image.png)
-Next up you have to choose the Setup Type. If the Azure subscribtion you want to deploy desktop.studio onto is new and does not include resources yet, choose "New Setup". If you have existing Azure resources like virtual machines or and Azure AD Domain Service in this subscribtion, you can choose "Integration" to integrate existing resources on this subscribtion into desktop.studio. Select the "Setup Type" and click "Next".
+Next up you have to choose the Setup Type. If the Azure subscription you want to deploy desktop.studio onto is new and does not include resources yet, choose "New Setup". If you have existing Azure resources like virtual machines or and Azure AD Domain Service in this subscription, you can choose "Integration" to integrate existing resources on this subscription into desktop.studio. Select the "Setup Type" and click "Next".
 ![20](https://app.lucidchart.com/publicSegments/view/1ad6b5b5-9795-415c-a29f-fd02340bcd0b/image.png)
-Select the Azure subscribtion you want to use for desktop.studio.
+Select the Azure subscription you want to use for desktop.studio.
 ![21](https://app.lucidchart.com/publicSegments/view/db74d089-df7a-48b1-87ae-dfa44a311803/image.png)
-Under "Select Domain Type" choose the type of domain you want to use for virtual machines in desktop.studio. For an optimized experiance we recommend using "Azure AD Domain Services". For more information on this topic check out 1.4 Choosing your Domain Type. Slecet your preffered "Domain Type" and click "Next".
+Under "Select Domain Type" choose the type of domain you want to use for virtual machines in desktop.studio. For an optimized experience we recommend using "Azure AD Domain Services". For more information on this topic check out 1.4 Choosing your Domain Type. Sleet your preferred "Domain Type" and click "Next".
 ![22](https://app.lucidchart.com/publicSegments/view/1e86e1de-5083-4f54-8c1a-30365ec68783/image.png)
-desktop.studio provides administrators with the option of creating new user account from with the desktop.studio App. Under "Choose your primary Domain" you can decide domain these newly created users have. Creating user from within desktop.studio is completely optinal though and you can keep administering your users via the Azure Active Directory instead. All your Azure AD User (except guest users) automaticaly gain access to desktop.studio.
+desktop.studio provides administrators with the option of creating new user account from with the desktop.studio App. Under "Choose your primary Domain" you can decide domain these newly created users have. Creating user from within desktop.studio is completely optional though and you can keep administering your users via the Azure Active Directory instead. All your Azure AD User (except guest users) automatically gain access to desktop.studio.
 Select your "Main Domain" and click "Next".
 ![23](https://app.lucidchart.com/publicSegments/view/49989192-a7fd-4813-83bc-1da0b3b977fc/image.png)
-Next up you have to select a first Microsoft Azure Datacenter Location to add to your desktop.studio tenant. When choosing a data center location two factors have to be considered:
-* Latency: The further the distance between your client PC and the data center the higher the potential latency you experiance on your virtual machines.
-* Availability of virtual machine: not every Azure data center offers the same virtual machines. For example while you might be temptet to choose a Swiss data center location, if your company is located in Switzerland due to latency reasons, Azure data centers in Switzerland do not offer VMs with GPUs attached to them. So the closest Azure center with GPU enabled VMs is located in West Europe.  
+Next up you have to select a first Microsoft Azure Datacentre Location to add to your desktop.studio tenant. When choosing a data centre location two factors have to be considered:
+* Latency: The further the distance between your client PC and the data centre the higher the potential latency you experience on your virtual machines.
+* Availability of virtual machine: not every Azure data centre offers the same virtual machines. For example while you might be tempted to choose a Swiss data centre location, if your company is located in Switzerland due to latency reasons, Azure data centres in Switzerland do not offer VMs with GPUs attached to them. So the closest Azure centre with GPU enabled VMs is located in West Europe.  
 
-You can find more info about Azure datacenter locations under [azure.microsoft.com/global-infrastructure/geographies](azure.microsoft.com/global-infrastructure/geographies). You are able to add aditional Azure datacenter locations after onboarding. Choose your preffered "Location" and click "Next".
+You can find more info about Azure datacentre locations under [azure.microsoft.com/global-infrastructure/geographies](azure.microsoft.com/global-infrastructure/geographies). You are able to add additional Azure datacentre locations after onboarding. Choose your preferred "Location" and click "Next".
 ![24](https://app.lucidchart.com/publicSegments/view/85f1c764-3eac-4233-bbce-7bf6296572f7/image.png)
 Under "Define virtual Network" you can choose the local IP range for the virtual network, which will be used by desktop.studio VMs. In case you have a local company network, which you may want to connect to desktop.studio via a VPN (virtual private network), we recommend selecting a different IP range for desktop.studio to avoid overlapping IPs. Select an "IP Range" and click "Next".
 ![25](https://app.lucidchart.com/publicSegments/view/80628d73-9e15-4bb2-92b4-2a4dabe3dfe0/image.png)
-Finally you have to enter an email address where you will receive an email with the login credentials of your desktop.studio tenant admin user, once the onboarding process is finished. This mail address will also be used to send you critical information (i.e. potential maintanace windows, etc.) about the desktop.studio environment. Though can change this email address again inside desktop.studio at a later point. This is also where you have the possiblity to enter a voucher code if you have one. Enter the "email" and click "Setup desktop.studio!".
+Finally you have to enter an email address where you will receive an email with the login credentials of your desktop.studio tenant admin user, once the onboarding process is finished. This mail address will also be used to send you critical information (i.e. potential maintenance windows, etc.) about the desktop.studio environment. Though can change this email address again inside desktop.studio at a later point. This is also where you have the possibility to enter a voucher code if you have one. Enter the "email" and click "Setup desktop.studio!".
 ![26](https://app.lucidchart.com/publicSegments/view/37465732-8d7c-4603-adbc-c1a99b82a9cf/image.png)
-Now the automized onboarding process will start an setup all necessary resources within your Azure subscribtion for desktop.studio. For an onboarding including an Azure AD Domain Services, this usually takes about 2 to 3 hours. Once the onboarding process is finished, you will receive a confirmation email with the login credentials for your desktop.studio superadmin user. Please reffer to the superadmin manual for more information.
+Now the automized onboarding process will start an setup all necessary resources within your Azure subscription for desktop.studio. For an onboarding including an Azure AD Domain Services, this usually takes about 2 to 3 hours. Once the onboarding process is finished, you will receive a confirmation email with the login credentials for your desktop.studio superadmin user. Please refer to the superadmin manual for more information.
 
 # 2. Amazon AWS
 Coming soon!
 
 # 3. Google Cloud
 Coming soon!
-
