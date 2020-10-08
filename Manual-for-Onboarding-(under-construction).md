@@ -44,7 +44,10 @@ Before you can start the onboarding process you need to decide which type of dom
 Below you will find a quick summery of each option.  
 
 ### No Domain
-Choosing "No Domain" simply means that VMs setup via desktop.studio will not be automatically domain joined. This means all user will be connect to the 
+Choosing "No Domain" simply means that VMs setup via desktop.studio will not be automatically joined to a domain. All user will be connect to the machines via desktop.studio as the default adminstartor account called "superadmin". Additional user can only be added manually on the VMs themselves and to connect to the VM with a different user, the RDP file has to be downloaded from desktop.studio (Workplace settings --> download RDP file). For multi user environments this would be very time-consuming administrators and a sub optimal user expirance. This is why we only recommend choosing this option, if there will be only a single user working with desktop.studio.
+
+### Azure Active Directory
+Join the VMs directly to Azure Active Directory looks like an administrator friendly and cost-efficient solution at first glance, since you are able to simply use all user from your Azure Active Directory
 
 ## 1.3 desktop.studio Service & Onboarding Process    
 In this step we will add the Enterprise application to your Azure tenant in charge of linking it with desktop.studio. Login to the [portal.azure.com](Azure portal) and go to the Azure "Marketplace".
