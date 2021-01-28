@@ -2,9 +2,9 @@ This guide is directed twoards administrators wanting to onboard a new tenant fr
 
 The following topics will be covered:  
 [1. Microsoft Azure](https://github.com/DesktopStudio/application/wiki/Manual-for-Onboarding#1-microsoft-azure)  
-[1.1 Prerequisites](https://github.com/DesktopStudio/application/wiki/Manual-for-Onboarding#11-prerequisites)  
-[1.2 Choosing the Domain Type](https://github.com/DesktopStudio/application/wiki/Manual-for-Onboarding#12-choosing-the-domain-type)  
-[1.3 desktop.studio Service & Onboarding Process](https://github.com/DesktopStudio/application/wiki/Manual-for-Onboarding#13-desktopstudio-service--onboarding-process)  
+  [1.1 Prerequisites](https://github.com/DesktopStudio/application/wiki/Manual-for-Onboarding#11-prerequisites)  
+  [1.2 Choosing the Domain Type](https://github.com/DesktopStudio/application/wiki/Manual-for-Onboarding#12-choosing-the-domain-type)  
+  [1.3 desktop.studio Service & Onboarding Process](https://github.com/DesktopStudio/application/wiki/Manual-for-Onboarding#13-desktopstudio-service--onboarding-process)  
 [2. Amazon AWS](https://github.com/DesktopStudio/application/wiki/Manual-for-Onboarding#2-amazon-aws)  
 [3. Google Cloud](https://github.com/DesktopStudio/application/wiki/Manual-for-Onboarding#3-google-cloud)  
 
