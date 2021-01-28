@@ -37,7 +37,7 @@ Once all prequisites are met, you can install the "AD Connector" service on the 
 4. Unpack the "adConnector.zip" directly into the "C:\DesktopStudio" folder, so the path to the "ADConnector.exe" file is "C:\DesktopStudio\ADConnector.exe"
 5. Run "cd C:\DesktopStudio"
 6. Open Powershell ISE as Administrator and open the "Installer.ps1" script
-7. Define the input for the "Installer.ps1" script using all variable below. 
+7. Define the input for the "Installer.ps1" script using all variables below. 
    * APIKey: generate a random key (for example using https://www.guidgenerator.com/). It has to be between 20 and 50 characters and may only consist of numbers and letters. Make sure to save this key, as you will need it again later
    * domainName: Name of your internal root domain (i.e. "example.com")
    * globalDomainOU: Name of your global domain organisational unit (i.e. "DC=example,DC=com")
