@@ -15,11 +15,11 @@ In order for the "AD Connector" service to communicate with the desktop.studio b
 
 ### Dedicated Organisational Unit
 desktop.studio needs two organisational units (OUs) within your local AD: 
-* OU for desktop.studio user rights management: The rights management for users within desktop.studio is configured via a dedicated OU. For this purpos, we recommend creating a separate OU specific for desktop.studio. 
-* OU for computer objects of desktop.studio: In addition you need to have an OU ready, where the computer objects created in desktop.studio are joined. This can be an already existing OU (where you might already have other computer objects), but should be seperate from the OU used for desktop.studio rights management.
+* **OU for desktop.studio user rights management**: The rights management for users within desktop.studio is configured via a dedicated OU. For this purpos, we recommend creating a separate OU specific for desktop.studio. 
+* **OU for computer objects of desktop.studio**: In addition you need to have an OU ready, where the computer objects created in desktop.studio are joined. This can be an already existing OU (where you might already have other computer objects), but should be seperate from the OU used for desktop.studio rights management.
 
 ### Service User
 The "AD Connector" service has to be operated by a service user, which is part of your local Active Directory and also responsible for managaing certain tasks with the above mentioned OUs. The user requires the following rights:
-* Administrator rights on the machine where the "AD Connector" service is running
-* Right to create, delete and change Group Objects in the OU for desktop.studio user rights management
-* Right to join and delete Computer Objects in the OU for computer objects of desktop.studio
+* **Administrator rights** on the machine where the "AD Connector" service is running
+* Right to create, delete and change **Group Objects** in the OU for desktop.studio user rights management
+* Right to join and delete **Computer Objects** in the OU for computer objects of desktop.studio
