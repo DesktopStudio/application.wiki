@@ -3,7 +3,8 @@ This manual will cover the option to attach a local Active Directory (AD) to you
 The following topics will be covered:
 1. Prerequisites
 2. Installing the "AD Connector" Service
-3. Configuring desktop.studio
+3. Changing DNS
+4. Configuring desktop.studio
 
 # 1. Prerequisites
 ### Onboarding via Azure Marketplace
