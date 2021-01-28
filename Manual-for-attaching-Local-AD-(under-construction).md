@@ -33,7 +33,7 @@ Once all prequisites are met, you can install the "AD Connector" service on the 
 4. Unpack the "adConnector.zip" directly into the "C:\DesktopStudio" folder, so the path to the "ADConnector.exe" file is "C:\DesktopStudio\ADConnector.exe"
 5. Run "cd C:\DesktopStudio"
 6. Open Powershell ISE as Administrator and open the "Installer.ps1" script
-7. Execute the "Installer.ps1" script and input all below defined variables. Your command should look something like this '.\Installer.ps1 -APIKey "5778003b60d74e4591ae27a8d06ebaee" -domainName "desktop.studio" -globaldDomainOU "DC=desktop,DC=studio" ...'
+7. Define the input for the "Installer.ps1" script using all variable below:
 * APIKey: generate a random key (for example using https://www.guidgenerator.com/). It has to be between 20 and 50 characters and may only consist of numbers and letters. Make sure to save this key, as you will need it again later
 * domainName: Name of your internal root domain (i.e. "example.com")
 * globalDomainOU: Name of your global domain organisational unit (i.e. "DC=example,DC=com")
@@ -42,3 +42,5 @@ Once all prequisites are met, you can install the "AD Connector" service on the 
 * userDomainOU: If you want to be able to to create new users via desktop.studio, you can enter the OU where these users should be created. If you do not plan on using this feature, you can also just enter the same input as for "groupDomainOU".
 * certHash: Certificate Hash of the prepared certificate.
 * allDomains: If you have several child domains, enter all of them here (i.e. "test.example.com;ast.example.com;example.com"). If you just have one domain, just reenter the input from "domainName"
+Your command should look something like this '.\Installer.ps1 -APIKey "5778003b60d74e4591ae27a8d06ebaee" -domainName "desktop.studio" -globaldDomainOU "DC=desktop,DC=studio" ...'
+8. 
