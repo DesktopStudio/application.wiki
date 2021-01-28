@@ -42,5 +42,6 @@ Once all prequisites are met, you can install the "AD Connector" service on the 
    * userDomainOU: If you want to be able to to create new users via desktop.studio, you can enter the OU where these users should be created. If you do not plan on using this feature, you can also just enter the same input as for "groupDomainOU".
    * certHash: Certificate Hash of the prepared certificate.
    * allDomains: If you have several child domains, enter all of them here (i.e. "test.example.com;ast.example.com;example.com"). If you just have one domain, just reenter the input from "domainName"
-<br>Your command should look something like this '.\Installer.ps1 -APIKey "5778003b60d74e4591ae27a8d06ebaee" -domainName "desktop.studio" -globaldDomainOU "DC=desktop,DC=studio" ...'
+
+Your command should look something like this '.\Installer.ps1 -APIKey "5778003b60d74e4591ae27a8d06ebaee" -domainName "desktop.studio" -globaldDomainOU "DC=desktop,DC=studio" ...'
 8. 
