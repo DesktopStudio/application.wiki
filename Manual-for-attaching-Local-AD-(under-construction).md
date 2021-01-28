@@ -5,4 +5,4 @@ The following topics will be covered:
 
 # 1. Prerequisites
 ### Onboarding via Azure Marketplace
-Before you can start to attach your local domain to your desktop.studio setup, you first need to onboard your Microsoft Azure Tenant using the "no Domain"  option. Please go to [Manual for Onboarding](https://github.com/DesktopStudio/application/wiki/Manual-for-Onboarding) for more details on this 
+Before you can start to attach your local domain to your desktop.studio setup, you first need to onboard your Microsoft Azure Tenant using the **"no Domain"**  option. Please go to [Manual for Onboarding](https://github.com/DesktopStudio/application/wiki/Manual-for-Onboarding) for more details on this 
