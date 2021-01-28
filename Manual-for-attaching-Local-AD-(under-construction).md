@@ -34,5 +34,5 @@ Once all prequisites are met, you can install the "AD Connector" service on the 
 5. Run "cd C:\DesktopStudio"
 6. Open Powershell ISE as Administrator and open the "Installer.ps1" script
 7. Execute the "Installer.ps1" script and input all below defined variables. Your command should look something like this '.\Installer.ps1 -APIKey "5778003b60d74e4591ae27a8d06ebaee" -domainName "desktop.studio" -globaldDomainOU "DC=desktop,DC=studio" ...'
-&nbsp;&nbsp;* APIKey: generate a random key (for example using https://www.guidgenerator.com/). It has to be between 20 and 50 characters and may only consist of numbers and letters. Make sure to save this key, as you will need it again later.
+<br>&nbsp;&nbsp;* APIKey: generate a random key (for example using https://www.guidgenerator.com/). It has to be between 20 and 50 characters and may only consist of numbers and letters. Make sure to save this key, as you will need it again later.
 &nbsp;&nbsp;* test
