@@ -27,7 +27,9 @@ The "AD Connector" service has to be operated by a service user, which is part o
 
 # 2. Installing the "AD Connector" Service
 Once all prequisites are met, you can install the "AD Connector" service on the prepared machine. Please follow theses steps:
-1. Create a new folder under "C:\DesktopStudio"
+1. Create a new folder on your OS drive called "C:\DesktopStudio"
 2. Download the desktop.studio "AD Connector" service [here](https://desktopstudiopublic.blob.core.windows.net/adconnector/adConnector.zip)
 3. Unblock the "adConnector.zip" file (Right click the file -> "Properties" -> "General" -> "Security" -> Check the "Unblock" box -> "Apply")
 4. Unpack the "adConnector.zip" directly into this folder, so the path to the "ADConnector.exe" file is "C:\DesktopStudio\ADConnector.exe"
+5. Open Powershell ISE as Administrator
+6. 
