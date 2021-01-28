@@ -30,6 +30,7 @@ Once all prequisites are met, you can install the "AD Connector" service on the 
 1. Create a new folder on your OS drive called "C:\DesktopStudio"
 2. Download the desktop.studio "AD Connector" service [here](https://desktopstudiopublic.blob.core.windows.net/adconnector/adConnector.zip)
 3. Unblock the "adConnector.zip" file (Right click the file -> "Properties" -> "General" -> "Security" -> Check the "Unblock" box -> "Apply")
-4. Unpack the "adConnector.zip" directly into this folder, so the path to the "ADConnector.exe" file is "C:\DesktopStudio\ADConnector.exe"
-5. Open Powershell ISE as Administrator
-6. 
+4. Unpack the "adConnector.zip" directly into the "C:\DesktopStudio" folder, so the path to the "ADConnector.exe" file is "C:\DesktopStudio\ADConnector.exe"
+5. Run "cd C:\DesktopStudio"
+6. Open Powershell ISE as Administrator and open the "Installer.ps1" script
+7. Execute the "Installer.ps1" script and input all below defined variables. Your command should look something like this ".\Installer.ps1 -APIKey "5778003b60d74e4591ae27a8d06ebaee" -domainName "desktop.studio" -globaldDomainOU "DC=desktop,DC=studio" ..."
