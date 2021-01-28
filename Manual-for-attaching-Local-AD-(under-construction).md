@@ -51,6 +51,6 @@ Once all prequisites are met, you can install the "AD Connector" service on the 
 ```
 .\Installer.ps1 -APIKey "5778003b60d74e4591ae27a8d06ebaee" -domainName "example.com" -globaldDomainOU "DC=example,DC=com" -groupDomainOU "OU=Azure-Groups-desktopstudio,OU=Azure-Groups,OU=Azure,DC=example,DC=com" -tenantPrefix "DS_" -userDomainOU "OU=Azure-Groups-desktopstudio,OU=Azure-Groups,OU=Azure,DC=example,DC=com" -certHash "1544f0e896b15cb38788342d7e516c8ada5ee784" -allDomains "test.example.com;ast.example.com;example.com"
 ```
-8. Execute the command. If you encounter an error, try fixing it or contact your desktop.studio representative for help. Only continue, once you were able to run the script without encountering an error within Powershell.
+8. Execute the command. If you encounter an error, try fixing it or contact your desktop.studio representative for help. Only continue once you were able to run the script without encountering an error within Powershell.
 9. Open "Services" (C:\Windows\System32\services.msc). You should now see a service called "ADConnectorDS", which is currently "Log On As" "Local System". Change the user for this service to your prepared Service User (Right click -> "Properties" -> "Log On" -> activate "This account" and enter username and password of the Service User -> "Apply").
 10. Restart the "ADConnectorDS" service (Right click -> "Restart")
