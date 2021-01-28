@@ -39,7 +39,7 @@ Once all prequisites are met, you can install the "AD Connector" service on the 
    * domainName: Name of your internal root domain (i.e. "example.com")
    * globalDomainOU: Name of your global domain organisational unit (i.e. "DC=example,DC=com")
    * groupDomainOU: Distinguished Name of the OU you definied for desktop.studio user rights management (i.e. "OU=Azure-Groups-desktopstudio,OU=Azure-Groups,OU=Azure,DC=example,DC=com")
-   * tenantPrefix: Define the prefix used for AD groups created by the "AD Connector" service. We generally recomment "DS_"
+   * tenantPrefix: Define the prefix used for AD groups created by the "AD Connector" service. We generally recommend "DS_"
    * userDomainOU: If you want to be able to to create new users via desktop.studio, you can enter the OU where these users should be created. If you do not plan on using this feature, you can also just enter the same input as for "groupDomainOU".
    * certHash: Certificate Hash of the prepared certificate.
    * allDomains: If you have several child domains, enter all of them here (i.e. "test.example.com;ast.example.com;example.com"). If you just have one domain, just reenter the input from "domainName"
