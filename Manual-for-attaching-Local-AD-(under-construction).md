@@ -30,6 +30,9 @@ The "AD Connector" service has to be operated by a service user, which is part o
 * Right to create, delete and change **Group Objects** in the OU for desktop.studio user rights management
 * Right to join and delete **Computer Objects** in the OU for computer objects of desktop.studio
 
+### Sync local AD with Azure AD
+Once your local AD is connect to desktop.studio you can still chose to use your Azure Active Directory to authenticate within the desktop.studio App, even though the VMs create in desktop.studio are joined to your local domain. The upside of this is, that you can use any multi factor authentication or other restrictions you have set for your Azure Tenant also for desktop.studio. The downside is, that only user which exist in your Azure Active Directory as well as your local Domain, may be used for desktop.studio. To make sure this works smoothly we recommend using a [sync from your local AD to your Azure AD](https://docs.microsoft.com/en-us/microsoft-365/enterprise/set-up-directory-synchronization?view=o365-worldwide). 
+
 # 2. Installing the "AD Connector" Service
 Once all prequisites are met, you can install the "AD Connector" service on the prepared machine. Please follow theses steps:
 1. Create a new folder on your OS drive called "C:\DesktopStudio"
