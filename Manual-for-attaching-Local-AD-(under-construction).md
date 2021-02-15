@@ -3,8 +3,9 @@ This manual will cover the option to attach a local Active Directory (AD) to you
 The following topics will be covered:
 1. Prerequisites
 2. Installing the "AD Connector" Service
-3. Changing DNS
-4. Configuring desktop.studio
+3. Creating DS_TenantAdmin Group
+4. Changing DNS
+5. Configuring desktop.studio
 
 # 1. Prerequisites
 ### Onboarding via Azure Marketplace
@@ -58,3 +59,5 @@ Once all prequisites are met, you can install the "AD Connector" service on the 
 8. Execute the command. If you encounter an error, try fixing it or contact your desktop.studio representative for help. Only continue once you were able to run the script without encountering an error within Powershell.
 9. Open "Services" (C:\Windows\System32\services.msc). You should now see a service called "ADConnectorDS", which is currently "Log On As" "Local System". Change the user for this service to your prepared Service User (Right click -> "Properties" -> "Log On" -> activate "This account" and enter username and password of the Service User -> "Apply").
 10. Restart the "ADConnectorDS" service (Right click -> "Restart")
+
+# 3. Creating DS_TenantAdmin Group
