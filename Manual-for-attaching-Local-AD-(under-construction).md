@@ -1,4 +1,4 @@
-This manual will cover the option to attach a local Active Directory (AD) to your desktop.studio so VMs created via desktop.studio are automatically joined to your local Domain.
+This manual will cover the option to attach a local Active Directory (AD) to your desktop.studio so VMs created via desktop.studio are automatically joined to your local Domain. This guide is directed twoards Windows based local Active Directories.
 
 The following topics will be covered:
 1. Prerequisites
