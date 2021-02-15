@@ -61,3 +61,10 @@ Once all prequisites are met, you can install the "AD Connector" service on the 
 10. Restart the "ADConnectorDS" service (Right click -> "Restart")
 
 # 3. Creating DS_TenantAdmin Group
+When attaching a local AD to desktop.studio the user management within desktop.studio is managed via AD groups which are automatically created in the **OU for desktop.studio user rights management**. There is only on group you have to manually create in order to define global administartors for your desktop.studio tenant. 
+
+Go to your local Active Directory and navigate to the OU you earlier defined for desktop.studio rights management. Here create a security group called "DS_TenantAdmin". Finally add one or more users to this group, who you want to have global administrator rights for your desktop.studio tenant. 
+
+This is the only right in desktop.studio you have define directly in your local AD. All other rights can be definied by logging into desktop.studio using your global administrator account.
+
+# 4. Changing DNS
